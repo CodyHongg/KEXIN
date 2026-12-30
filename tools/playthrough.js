@@ -133,7 +133,14 @@ function createPlaythrough(){
   input.dispatchEvent(new CompositionEvent('compositionend',{bubbles:true}));
   click(q('.ku-keys'));
   const key=q('.ku-palette button');
-  click(key);click(q('.ku-del'));check(action('confirm').disabled,'Empty name');
+  click(key);
+  check(input.value.length>0,'Palette did not insert a name');
+  // English and other locales insert whole words. Delete removes one code point.
+  for(const _ of Array.from(input.value)){
+   const expected=Array.from(input.value).slice(0,-1).join('');
+   click(q('.ku-del'));check(input.value===expected,'Delete must remove one character');
+  }
+  check(action('confirm').disabled,'Empty name');
   click(key);click(key);const name=q('input').value;
   click(action('confirm'));
   check(state().phase==='finished'&&q('.ku-work-name').textContent===name,'Name did not persist');
