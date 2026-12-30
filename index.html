@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23713121'/%3E%3Ctext x='24' y='36' font-size='34' text-anchor='middle' fill='%23ffddb0'%3E刻%3C/text%3E%3C/svg%3E">
+  
+  <script data-hm-runtime="runtime/render-settings.js">(function () {
+  if (window.HMRenderSettings) return;
+  var params = new URLSearchParams(window.location.search);
+  function clamp(value, min, max) { return Math.min(max, Math.max(min, value)); }
+  function urlValue(name, min, max) {
+    var raw = params.get(name) ?? (name === "pixelRatio" ? params.get("ratio") : null);
+    var value = raw === null || raw.trim() === "" ? NaN : Number(raw);
+    return Number.isFinite(value) && value > 0 ? clamp(value, min, max) : null;
+  }
+  var initialFps = urlValue("fps", 1, 120) ?? 60;
+  var initialRatio = urlValue("pixelRatio", 0.25, 2);
+  var fpsOverride = null;
+  var ratioOverride = null;
+  function get() {
+    var dpr = window.devicePixelRatio;
+    var defaultRatio = Number.isFinite(dpr) && dpr > 0 ? clamp(dpr, 0.25, 2) : 1;
+    return { fps: fpsOverride ?? initialFps, pixelRatio: ratioOverride ?? initialRatio ?? defaultRatio };
+  }
+  function isSupported() {
+    var loop = window.__HM_GAME_LOOP__;
+    return !!(loop && loop.renderSettingsVersion === 1 && loop.renderSettingsBound === true);
+  }
+  function value(input, name, min, max) {
+    if (input === null) return null;
+    if (typeof input !== "number" || !Number.isFinite(input) || input <= 0) {
+      throw new TypeError(name + " must be a positive finite number or null");
+    }
+    return clamp(input, min, max);
+  }
+  function set(patch) {
+    if (!patch || typeof patch !== "object" || Array.isArray(patch) ||
+        Object.keys(patch).some(function (key) { return key !== "fps" && key !== "pixelRatio"; })) {
+      throw new TypeError("Expected a settings object containing fps and/or pixelRatio");
+    }
+    // Validate the complete patch before mutating either override.
+    var fps = Object.hasOwn(patch, "fps") ? value(patch.fps, "fps", 1, 120) : fpsOverride;
+    var ratio = Object.hasOwn(patch, "pixelRatio") ? value(patch.pixelRatio, "pixelRatio", 0.25, 2) : ratioOverride;
+    fpsOverride = fps;
+    ratioOverride = ratio;
+    return get();
+  }
+  Object.defineProperty(window, "HMRenderSettings", {
+    value: Object.freeze({ v: 1, get: get, set: set, isSupported: isSupported }),
+    writable: false, configurable: false
+  });
+  window.addEventListener("message", function (event) {
+    // Embedding-parent capability only: reject children, siblings and unrelated windows.
+    if (window.parent === window || event.source !== window.parent) return;
+    var request = event.data;
+    if (!request || request.v !== 1 ||
+        (request.type !== "hm:render-settings:get" && request.type !== "hm:render-settings:set") ||
+        typeof request.requestId !== "string" || !request.requestId || request.requestId.length > 128) return;
+    var result = { v: 1, type: "hm:render-settings:result", requestId: request.requestId, ok: true };
+    try {
+      if (request.type === "hm:render-settings:set") set(request.settings);
+    } catch (error) {
+      result.ok = false;
+      result.error = "Invalid render settings";
+    }
+    result.settings = get();
+    result.supported = isSupported();
+    // Only numeric graphics targets are returned to that same parent. Opaque parents
+    // cannot be named as a targetOrigin; no game data or privileged action is exposed.
+    try {
+      event.source.postMessage(result, event.origin && event.origin !== "null" ? event.origin : "*");
+    } catch (error) { /* The embedding window may have navigated since its request. */ }
+  });
+})();
+</script>
+  <style data-hm-runtime="runtime/game-interaction.css">
+    :where(html, body, canvas) {
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    /* Cursor visibility belongs to the game's active interaction state, not hover.
+       Menus/loading keep the pointer; gameplay may explicitly opt into none. */
+    :where(canvas) {
+      cursor: var(--hm-game-cursor, auto);
+    }
+    :where(input, textarea, :read-write) {
+      -webkit-touch-callout: default !important;
+      -webkit-user-select: text !important;
+      user-select: text !important;
+    }
+    :where([contenteditable="false"]) {
+      -webkit-touch-callout: none !important;
+      -webkit-user-select: none !important;
+      user-select: none !important;
+    }</style>
+  <style data-hm-runtime="runtime/ui-layout.css">
+:root {
+  font-size: clamp(12px, 2.962963vmin, 32px);
+  /* Minimum hit area: 44px on phones, capped at 56px so desktop controls follow the concept's density. */
+  --hm-ui-touch: max(44px, min(4rem, 56px));
+  --hm-ui-space: 1.5rem; --hm-ui-gap: 0.75rem;
+  --hm-ui-font: 1rem; --hm-ui-title: 1.75rem; --hm-ui-caption: 0.75rem;
+  --hm-ui-icon: 1.5rem;
+  /* Visual language: neutral until the brief's texturesUi sets these on :root.
+     They exist so the game has named places for its own style instead of inline values. */
+  --hm-ui-bg: transparent;
+  --hm-ui-fg: inherit;
+  --hm-ui-accent: currentColor;
+  --hm-ui-panel-bg: transparent;
+  --hm-ui-panel-border: currentColor;
+  --hm-ui-radius: 0px;
+  --hm-ui-shadow: none;
+  --hm-ui-font-display: inherit;
+  --hm-ui-font-body: inherit;
+}
+:where([data-hm-ui]) {
+  position: fixed; inset: 0; box-sizing: border-box; z-index: 10;
+  display: grid; grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto; gap: var(--hm-ui-gap);
+  padding: max(var(--hm-ui-space), env(safe-area-inset-top)) max(var(--hm-ui-space), env(safe-area-inset-right)) max(var(--hm-ui-space), env(safe-area-inset-bottom)) max(var(--hm-ui-space), env(safe-area-inset-left));
+  font-size: var(--hm-ui-font); line-height: 1.3; pointer-events: none;
+  color: var(--hm-ui-fg); font-family: var(--hm-ui-font-body);
+  background: var(--hm-ui-bg);
+}
+:where([data-hm-ui] *, [data-hm-ui] *::before, [data-hm-ui] *::after) { box-sizing: border-box; }
+:where([data-hm-ui] .hm-ui-top, [data-hm-ui] .hm-ui-bottom) {
+  min-width: 0; display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: space-between; gap: var(--hm-ui-gap);
+}
+:where([data-hm-ui] .hm-ui-top) { grid-row: 1; }
+:where([data-hm-ui] .hm-ui-bottom) { grid-row: 3; }
+:where([data-hm-ui] .hm-ui-actions) {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: var(--hm-ui-gap); min-width: 0; max-width: 100%;
+}
+:where([data-hm-ui] .hm-ui-center) {
+  grid-row: 2; align-self: stretch; justify-self: stretch;
+  display: grid; place-items: center; min-width: 0;
+  max-width: 100%; max-height: 100%; min-height: 0; overflow: auto; pointer-events: auto;
+}
+:where([data-hm-ui] button, [data-hm-ui] [role="button"]) {
+  min-width: var(--hm-ui-touch); min-height: var(--hm-ui-touch);
+  flex-shrink: 0; font: inherit; line-height: inherit;
+  touch-action: manipulation; pointer-events: auto;
+}
+:where([data-hm-ui] h1, [data-hm-ui] h2) { font-size: var(--hm-ui-title); font-family: var(--hm-ui-font-display); margin: 0; max-width: 100%; overflow-wrap: break-word; text-wrap: balance; }
+/* Fixed unified fallback loading overlay: zero external assets, always ready at T0 until a delivered loading UI finishes preloading or game is ready. */
+[data-hm-loading] {
+  position: fixed; inset: 0; z-index: 9999; box-sizing: border-box;
+  display: grid; place-items: center;
+  padding: max(1.5rem, env(safe-area-inset-top)) max(1.5rem, env(safe-area-inset-right)) max(1.5rem, env(safe-area-inset-bottom)) max(1.5rem, env(safe-area-inset-left));
+  background: radial-gradient(ellipse at 50% 38%, #1c273b 0%, #0e1522 68%, #070b12 100%);
+  color: #eef3fb; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  pointer-events: auto;
+}
+[data-hm-loading][hidden], [data-hm-loading][data-hm-handoff="custom"] { display: none !important; }
+[data-hm-loading] .hm-boot-card {
+  width: min(22rem, 84vw); display: flex; flex-direction: column; align-items: center; gap: 0.9rem; text-align: center;
+}
+[data-hm-loading] .hm-boot-ring {
+  width: 2.6rem; height: 2.6rem; border-radius: 50%;
+  border: 3px solid rgba(168, 200, 255, 0.22); border-top-color: #7cc0ff;
+  animation: hm-boot-spin 0.9s linear infinite;
+}
+@keyframes hm-boot-spin { to { transform: rotate(360deg); } }
+[data-hm-loading] progress {
+  width: 100%; height: 0.55rem; appearance: none; -webkit-appearance: none;
+  border: 1px solid rgba(168, 200, 255, 0.28); border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1); overflow: hidden;
+}
+[data-hm-loading] progress::-webkit-progress-bar { background: transparent; border-radius: 999px; }
+[data-hm-loading] progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #569dff, #93dbff); border-radius: 999px; transition: width 140ms ease-out;
+}
+[data-hm-loading] progress::-moz-progress-bar {
+  background: linear-gradient(90deg, #569dff, #93dbff); border-radius: 999px;
+}
+[data-hm-loading] [data-hm-loading-status] {
+  font-size: 0.9rem; line-height: 1.35; color: rgba(238, 243, 251, 0.86); letter-spacing: 0.02em;
+}
+[data-hm-loading][data-phase="failed"] .hm-boot-ring { animation: none; border-color: rgba(255, 118, 118, 0.45); border-top-color: #ff7676; }
+
+[data-hm-art-content="safe"] { box-sizing:border-box; min-width:0; max-width:100%; overflow-wrap:anywhere; }
+button[data-hm-art-content="safe"] { white-space:normal; }
+[data-hm-art]::before { content:""; position:absolute; inset:0; z-index:-1; box-sizing:border-box; pointer-events:none; background-repeat:no-repeat; border-style:none!important; border-width:0!important; border-color:transparent!important; border-radius:0!important; outline:none!important; box-shadow:none!important; background-color:transparent!important; }
+button[data-hm-art="button"]::before { background-image:var(--hm-art-normal-image); background-size:var(--hm-art-normal-size); background-position:var(--hm-art-normal-position); }
+button[data-hm-art="button"]:hover:not(:disabled)::before { background-image:var(--hm-art-hover-image); background-size:var(--hm-art-hover-size); background-position:var(--hm-art-hover-position); }
+button[data-hm-art="button"]:active:not(:disabled)::before { background-image:var(--hm-art-pressed-image); background-size:var(--hm-art-pressed-size); background-position:var(--hm-art-pressed-position); }
+button[data-hm-art="button"]:disabled::before { background-image:var(--hm-art-disabled-image); background-size:var(--hm-art-disabled-size); background-position:var(--hm-art-disabled-position); }
+button[data-hm-art="button"][data-hm-art-sliced="true"]::before { background:none!important; border-style:solid!important; border-width:var(--hm-art-button-width)!important; border-image-source:var(--hm-art-normal-image); border-image-slice:var(--hm-art-button-slice); border-image-repeat:stretch; }
+button[data-hm-art="button"][data-hm-art-sliced="true"]:hover:not(:disabled)::before { border-image-source:var(--hm-art-hover-image); }
+button[data-hm-art="button"][data-hm-art-sliced="true"]:active:not(:disabled)::before { border-image-source:var(--hm-art-pressed-image); }
+button[data-hm-art="button"][data-hm-art-sliced="true"]:disabled::before { border-image-source:var(--hm-art-disabled-image); }
+[data-hm-icon] { display:inline-block; inline-size:var(--hm-ui-icon); block-size:var(--hm-ui-icon); flex:none; background-image:var(--hm-art-icon-image); background-size:var(--hm-art-icon-size); background-position:var(--hm-art-icon-position); background-repeat:no-repeat; }
+:where([data-hm-icon="placeholder"]) { box-sizing:border-box; border-radius:24%; background-color:color-mix(in srgb, var(--hm-ui-accent, currentColor) 26%, transparent); border:1.5px solid color-mix(in srgb, var(--hm-ui-accent, currentColor) 58%, transparent); box-shadow:inset 0 1px 0 rgba(255,255,255,.32); }
+[data-hm-surface] { background-repeat:repeat; background-position:center; background-clip:padding-box; }
+[data-hm-icon="true"][data-hm-icon-tint] { background-image:none; background-color:var(--hm-art-icon-color); -webkit-mask-image:var(--hm-art-icon-image); mask-image:var(--hm-art-icon-image); -webkit-mask-size:var(--hm-art-icon-size); mask-size:var(--hm-art-icon-size); -webkit-mask-position:var(--hm-art-icon-position); mask-position:var(--hm-art-icon-position); -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat; }
+[data-hm-art="panel"]::before { background-image:var(--hm-art-panel-image); background-size:var(--hm-art-panel-size); background-position:var(--hm-art-panel-position); }
+[data-hm-art="panel"][data-hm-art-sliced="true"]::before { background-image:none; border-style:solid!important; border-width:var(--hm-art-panel-width)!important; border-image-source:var(--hm-art-panel-image); border-image-slice:var(--hm-art-panel-slice); border-image-repeat:stretch; }
+</style>
+  <script data-hm-runtime="runtime/game-interaction.js">(() => {
+  const installed = Symbol.for("hm.gameInteraction");
+  if (document[installed]) return;
+  document[installed] = true;
+
+  function elementOf(event) {
+    const target = event.composedPath()[0] || event.target;
+    return target instanceof Element ? target : target?.parentElement;
+  }
+
+  function allowsEditing(element) {
+    return element && (element.closest("input, textarea, select") || element.isContentEditable);
+  }
+
+  document.addEventListener("contextmenu", (event) => {
+    if (!allowsEditing(elementOf(event))) event.preventDefault();
+  }, { capture: true });
+
+  document.addEventListener("dragstart", (event) => {
+    const element = elementOf(event);
+    if (allowsEditing(element) || element?.closest('[data-hm-native-drag="true"]')) return;
+    event.preventDefault();
+  }, { capture: true });
+})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>刻·心 | KEXIN — The Art of Leathercraft</title>
+  <link rel="preload" as="image" href="./assets/ui/walnut-grain.webp" fetchpriority="high" data-hm-ui-loading-preload>
+  <link rel="preload" as="font" href="./assets/fonts/numeric.woff2" type="font/woff2" crossorigin fetchpriority="high" data-hm-ui-loading-preload>
+  <script data-hm-ui-font-boot>(function(){var c={"src":"zh","srcScript":"zh","locales":["ar","de","en","es","fr","ja","ko","zh"],"num":"assets/fonts/numeric.woff2","def":{"css":"assets/fonts/ui-fonts.css","fonts":["assets/fonts/display.woff2","assets/fonts/body.woff2"]},"scripts":{"zh":{"css":"assets/fonts/ui-fonts.css","fonts":["assets/fonts/display.woff2","assets/fonts/body.woff2"]},"ja":{"css":"assets/fonts/ui-fonts.ja.css","fonts":["assets/fonts/ja-display.woff2","assets/fonts/ja-body.woff2"]},"ko":{"css":"assets/fonts/ui-fonts.ko.css","fonts":["assets/fonts/ko-display.woff2","assets/fonts/ko-body.woff2"]},"latin":{"css":"assets/fonts/ui-fonts.latin.css","fonts":["assets/fonts/latin-display.woff2","assets/fonts/latin-body.woff2"]}}},h=document.head;if(!h)return;var r=new URLSearchParams(location.search).get("lang"),q=r?r.trim().split(/[-_]/)[0].toLowerCase():"",p=q&&(!c.locales||c.locales.indexOf(q)!==-1)?q:(c.src||""),k=p==="zh"?"zh":p==="ja"?"ja":p==="ko"?"ko":/^(?:en|fr|de|es|pt|it|nl|pl|sv|tr|vi|id)$/.test(p)?"latin":"",d=!p||p===c.src||(k&&k===c.srcScript),e=d?c.def:(k&&c.scripts&&c.scripts[k]?c.scripts[k]:null),n=document.currentScript;function add(el){if(n&&n.parentNode){n.insertAdjacentElement("afterend",el);n=el;}else{h.appendChild(el);}}if(e){var f=e.fonts||[],a=d?(c.srcScript||""):k;for(var i=0;i<f.length;i++){var l=document.createElement("link");l.rel="preload";l.as="font";l.href="./"+f[i];l.type="font/woff2";l.crossOrigin="anonymous";l.setAttribute("fetchpriority","high");l.setAttribute("data-hm-ui-loading-preload","");add(l);}var s=document.createElement("link");s.rel="stylesheet";s.href="./"+e.css;if(a)s.setAttribute("data-hm-ui-fonts-script",a);add(s);}else if(c.num){var st=document.createElement("style");st.setAttribute("data-hm-ui-fonts-script","numeric");st.textContent='@font-face{font-family:"HM-UI-Numeric";src:url("./'+c.num+'") format("woff2");font-display:swap;}';add(st);}})();</script>
+  <noscript data-hm-ui-font-boot><link rel="stylesheet" href="./assets/fonts/ui-fonts.css"></noscript>
+  <style>
+    /* Leave the body background unset. This skeleton fills the viewport; the game chooses its background through scene.background.
+       The host controls the fallback colour if the page cannot start. */
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; color: #f5f7fb; font-family: system-ui, sans-serif; }
+    #game { width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
+    .click-naming { pointer-events:auto; max-inline-size:100%; text-align:start; color:#e8c290; font-size:clamp(12px,2.6vmin,16px); }
+    .click-naming summary { cursor:var(--hm-game-cursor,pointer); padding:.35em .55em; }
+    .click-naming div { display:grid; grid-template-columns:repeat(auto-fit,minmax(44px,1fr)); max-height:min(23vh,150px); overflow:auto; gap:3px; }
+    .click-naming button { border:1px solid #866346; background:#33231b; color:#f2d7b1; }
+    .workshop-standby [data-hm-loading] { z-index:8; background:#1a120e; color:#e7c093; }
+    .workshop-standby .hm-boot-card { align-self:end; padding-block-end:5vh; }
+    .craft-standby { z-index:12; padding:0; display:block; font-family:'Noto Serif SC','Songti SC','STSong',serif; color:#f6ddbc; }
+    .craft-standby button, .craft-standby input { cursor:var(--hm-game-cursor,pointer); font-family:inherit; }
+    .craft-standby :focus-visible { outline:2px solid #f5cf95; outline-offset:3px; }
+    .craft-standby[data-craft-phase=cover] { background:linear-gradient(96deg,rgba(19,11,7,.82),rgba(26,15,10,.27) 43%,transparent 65%); }
+    .craft-cover { position:absolute; inset-inline-start:clamp(22px,6vw,96px); top:50%; transform:translateY(-50%); padding:clamp(12px,3vw,34px); border-inline-start:1px solid #b38453; }
+    .craft-title { font-size:clamp(38px,8vw,98px)!important; font-weight:550; letter-spacing:.12em; line-height:1.02; text-shadow:0 3px 25px #1f110b; color:#f0c893; }
+    .craft-seal { background:#893a2b; outline:1px solid #b37254; outline-offset:2px; color:#f4c39b; padding:3px 6px; display:inline-block; letter-spacing:.12em; }
+    .craft-cover p { font-size:clamp(14px,2.7vmin,21px); letter-spacing:.14em; margin:1.2em 0; }
+    .craft-cover small { display:block; margin-top:.8em; }
+    .craft-button { color:#f6ddbc; background:linear-gradient(164deg,#63432c,#332017 85%); border:1px solid #ac8054; border-radius:5px; padding:.4em .95em; box-shadow:inset 0 0 0 2px #321e163f,0 4px 16px #160a0870; font-size:clamp(12px,2.35vmin,17px)!important; }
+    .craft-button:hover:not(:disabled), .craft-button[aria-pressed=true] { border-color:#f4bc7e; background:linear-gradient(145deg,#8d6141,#503121); box-shadow:0 0 13px #d98a435a,inset 0 0 0 2px #6a3f28; }
+    .craft-button:active:not(:disabled) { background:#3d211b; }
+    .craft-button:disabled { color:#a18d78; background:#2d231c; border-color:#705642; cursor:default; opacity:.84; }
+    .craft-prompt { position:absolute; top:max(12px,env(safe-area-inset-top)); inset-inline:0; text-align:center; padding-inline:14px; color:#f5d6af; text-shadow:0 1px 6px #130a06,0 0 20px #26160f; font-size:clamp(16px,3.5vmin,27px); letter-spacing:.12em; }
+    .craft-bar { position:absolute; inset-inline:10px; bottom:max(9px,env(safe-area-inset-bottom)); display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:clamp(4px,1vmin,10px); }
+    .craft-choice { display:inline-flex; align-items:center; justify-content:center; gap:.46em; padding-inline:.65em; }
+    .craft-choice svg { width:40px; height:26px; overflow:visible; fill:none; stroke:#e2b47e; stroke-width:13; stroke-linecap:round; }
+    .craft-glyph { font-size:1.26em; text-shadow:0 0 12px currentColor; }
+    .craft-swatch { width:1em; height:1em; border:1px solid #e0b083; border-radius:50%; }
+    .craft-breath { position:absolute; right:5%; top:21%; width:clamp(53px,11vmin,82px); aspect-ratio:1; display:grid; place-items:center; border:1px solid #d3a37178; border-radius:100%; }
+    .craft-breath i { background:radial-gradient(circle,#ffdd9c4d,transparent 70%); border:1px solid #efbb76a6; border-radius:100%; width:85%; aspect-ratio:1; }
+    .click-naming[open] { flex-basis:100%; }
+    .craft-standby[data-craft-phase=naming] { background:linear-gradient(0deg,#0c070750,transparent 34%); }
+    .craft-end { position:absolute; bottom:max(10px,env(safe-area-inset-bottom)); inset-inline-start:50%; transform:translateX(-50%); width:min(95vw,560px); text-align:center; padding:clamp(8px,2vmin,19px); background:linear-gradient(155deg,#291a13f4,#1b120def); border:1px solid #a47851; border-radius:7px; box-shadow:0 8px 36px #140b09af; pointer-events:auto; }
+    .craft-end h2 { margin:0 0 .35em; font-size:clamp(16px,3.3vmin,27px); }
+    .craft-name-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:6px; }
+    .craft-name-row input { background:#190f0c; color:#f4ddbd; border:1px solid #a47851; border-radius:4px; min-height:44px; min-width:70px; inline-size:min(52vw,260px); padding:.38em .55em; font-size:max(16px,2.7vmin); }
+    @media(orientation:portrait){ .craft-cover { top:19%; transform:none; } .craft-choice{ min-width:52px; } .craft-breath{top:32%;} }
+  </style>
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+  <link rel="modulepreload" href="./vendor/three/three.module.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/asset-runtime.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/internal/asset-core.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/internal/asset-diagnostics.js" data-hm-preload>
+  <link rel="modulepreload" href="./vendor/three/addons/libs/meshopt_decoder.module.js" data-hm-preload>
+  <link rel="modulepreload" href="./vendor/three/addons/loaders/GLTFLoader.js" data-hm-preload>
+  <link rel="modulepreload" href="./vendor/three/addons/utils/SkeletonUtils.js" data-hm-preload>
+  <link rel="modulepreload" href="./vendor/three/addons/utils/BufferGeometryUtils.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/world.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/lights.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/game-camera.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/game-loop.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/scene-renderer.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/game-loading.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/audio-runtime.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/i18n.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/ui/game_ui.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/ui/handwork-fallback.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/ui/game_ui.assets.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/scene/render_style.1edec7f1e8b46adb.fdfd97ae.artisan.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/shaders/shading-settings.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/workshop.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/leather.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/motifs.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/effects.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/atmosphere.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/camera-director.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/render-tier.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/mouse-look.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/internal/scene-renderer.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/factory-usage.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/ui-art.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/scene/rain_window.fceb0c0e6b50bab3.440dfa8a.artisan.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/courtyard-fallback.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/assets.generated.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/scene/working_leather.c0c70b41f7ce24d1.1d4d6a5e.artisan.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/internal/camera-director.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/visual.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/internal/camera-axes.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/internal/camera-internal.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/internal/camera-rig.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/shaders/lit.vert.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/shaders/lit-skinned.vert.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/shaders/lit.frag.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/shaders/blend-surface.frag.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/shaders/sky.vert.js" data-hm-preload>
+  <link rel="modulepreload" href="./src/shaders/sky.frag.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/internal/camera-deoccluder.js" data-hm-preload>
+  <link rel="modulepreload" href="./runtime/internal/camera-effects.js" data-hm-preload>
+  <link rel="stylesheet" href="./src/ui/game_ui.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div data-hm-loading role="status" aria-live="polite"><div class="hm-boot-card"><div class="hm-boot-ring" aria-hidden="true"></div><progress max="1" value="0"></progress><span data-hm-loading-status></span></div></div>
+  <style>
+    #boot-message:not([hidden]){
+      position:fixed;inset:0;z-index:10000;background:radial-gradient(ellipse at center,#382116,#120b08);
+      display:grid;place-content:center;color:#f6deba;text-align:center;padding:20px;
+      font:18px/1.65 system-ui,sans-serif;
+    }
+    #boot-message p{max-width:26em}
+    #boot-message :is(button,a){font:inherit;color:inherit;background:#572b1a;border:1px solid #dba771;
+      cursor:pointer;border-radius:6px;text-decoration:none;padding:.45em 1em;justify-self:center}
+  </style>
+  <div id="boot-message" role="alert" hidden><p></p><button type="button">重新加载</button></div>
+  <script>
+    (() => {
+      const panel=document.getElementById('boot-message');
+      const canvas=document.getElementById('game');
+      panel.querySelector('button').addEventListener('click',()=>location.reload());
+      window.showWorkshopError = (message) => {
+        if (!panel.hidden) return;
+        panel.querySelector('p').textContent=message;
+        panel.hidden=false;
+      };
+      function fail() {
+        if(document.querySelector('[data-hm-loading]')?.dataset.phase!=='ready')
+          window.showWorkshopError('工坊加载失败。请确认游戏文件完整，并使用支持 WebGL 2 的新版浏览器。');
+      }
+      addEventListener('error', fail);
+      addEventListener('unhandledrejection',fail);
+      addEventListener('error',e=>{if(e.target?.matches?.('script[type="module"]'))fail()},true);
+      canvas.addEventListener('webglcontextcreationerror',()=>{
+        window.showWorkshopError('无法启动 3D 画面。请在浏览器设置里启用图形加速，或换用支持 WebGL 2 的浏览器。');
+      });
+      if (!window.WebGL2RenderingContext) window.showWorkshopError('此浏览器不支持 WebGL 2，请换用新版浏览器。');
+    })();
+  </script>
+  <script id="local-help">
+    if(location.protocol==='file:'){
+      window.showWorkshopError('这是开发版入口。离线游玩请打开上一级目录中的独立游戏文件。');
+      const link=document.createElement('a');
+      link.href='../KEXIN.html';
+      link.textContent='打开《刻·心》';
+      document.querySelector('#boot-message button').replaceWith(link);
+    }
+  </script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

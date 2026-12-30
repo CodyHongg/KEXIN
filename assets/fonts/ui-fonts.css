@@ -1,0 +1,34 @@
+/* Auto-generated self-hosted subsetted UI fonts (SIL OFL 1.1) */
+
+/* Ma Shan Zheng (马善政毛笔楷书) */
+@font-face {
+  font-family: "HM-UI-Display";
+  src: url("./display.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Noto Serif SC (思源宋体) */
+@font-face {
+  font-family: "HM-UI-Body";
+  src: url("./body.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cinzel */
+@font-face {
+  font-family: "HM-UI-Numeric";
+  src: url("./numeric.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --hm-ui-font-display: "HM-UI-Display", "Kaiti SC", "STKaiti", "KaiTi", "Songti SC", serif;
+  --hm-ui-font-body: "HM-UI-Body", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --hm-ui-font-numeric: "HM-UI-Numeric", Georgia, "Times New Roman", serif;
+}

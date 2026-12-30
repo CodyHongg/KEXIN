@@ -1,0 +1,13 @@
+import * as THREE from 'three';
+export const params={strength:1};
+export function create(opts={}){
+const g=new THREE.Group(), p={...params,...opts.params};g.userData.params=p;
+let seed=617;const r=()=>((seed=Math.imul(seed,1664525)+1013904223|0)>>>0)/4294967296;
+const n=48, geo=new THREE.InstancedBufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute([-1,-1,0,1,-1,0,1,1,0,-1,1,0],3));geo.setIndex([0,1,2,0,2,3]);geo.instanceCount=n;
+const a=[],b=[];for(let i=0;i<n;i++){const dust=i>=18, ang=(r()-.5)*2.65+.25, v=(dust?.055:.11)+r()*(dust?.10:.17);a.push(Math.cos(ang)*v,(dust?.10:.14)+r()*.19,Math.sin(ang)*v,r());b.push(dust?.007+r()*.009:.0009+r()*.0021,r(),r(),dust?1:0);}
+geo.setAttribute('motion',new THREE.InstancedBufferAttribute(new Float32Array(a),4));geo.setAttribute('detail',new THREE.InstancedBufferAttribute(new Float32Array(b),4));
+const mat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{age:{value:0},amount:{value:1}},vertexShader:`attribute vec4 motion,detail;uniform float age,amount;varying vec2 q;varying float alpha,k,s;void main(){float t=max(0.,age-motion.w*.038);float end=mix(.19,.44,detail.z);float life=t/end; k=detail.w;s=detail.y;float f=smoothstep(0.,.018,t)*(1.-smoothstep(.18,1.,life));alpha=f*mix(.79,.089,k)*smoothstep(detail.z*.68,detail.z*.68+.25,amount*.63);vec3 c=motion.xyz*(.24*(1.-exp(-t*6.0)));c.y=.002+max(0.,motion.y*t-.45*t*t);c.xz+=vec2(-motion.z,motion.x)*sin(t*10.+s*6.)*t*.11;vec4 mv=modelViewMatrix*vec4(c,1.);q=position.xy;float ang=s*12.+t*mix(9.,.9,k);mat2 rot=mat2(cos(ang),sin(ang),-sin(ang),cos(ang));mv.xy+=rot*(q*vec2(1.,mix(.64,.82,k)))*detail.x*mix(1.-.23*life,.48+t*5.2,k);gl_Position=projectionMatrix*mv;}`,
+fragmentShader:`varying vec2 q;varying float alpha,k,s;float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);}void main(){float grain=noise(q*8.+s*41.);float d=length(q)+(.5-noise(q*3.+s*29.))*mix(.34,.62,k);float shape=mix(1.-smoothstep(.43,.95,d),pow(1.-smoothstep(.02,1.,d),1.65)*(.46+.85*grain),k);vec3 col=mix(vec3(.63,.45,.27),vec3(.86,.72,.52),s);col=mix(col,vec3(.74,.58,.40),k*.55);gl_FragColor=vec4(col,alpha*shape);
+#include <colorspace_fragment>
+}`});const m=new THREE.Mesh(geo,mat);m.frustumCulled=false;g.add(m);g.userData.update=(t)=>{const v=Math.max(0,Math.min(2,p.strength));g.visible=t>=0&&t<.48&&v>0;mat.uniforms.age.value=t;mat.uniforms.amount.value=v;};g.userData.dispose=()=>{geo.dispose();mat.dispose();};g.userData.update(0);return g;
+}

@@ -1,0 +1,34 @@
+/* Auto-generated self-hosted subsetted UI fonts (SIL OFL 1.1) */
+
+/* Yuji Boku (游字墨) */
+@font-face {
+  font-family: "HM-UI-Display";
+  src: url("./ja-display.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Noto Serif JP (源ノ明朝) */
+@font-face {
+  font-family: "HM-UI-Body";
+  src: url("./ja-body.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cinzel */
+@font-face {
+  font-family: "HM-UI-Numeric";
+  src: url("./numeric.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --hm-ui-font-display: "HM-UI-Display", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", Georgia, serif;
+  --hm-ui-font-body: "HM-UI-Body", "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", Georgia, serif;
+  --hm-ui-font-numeric: "HM-UI-Numeric", Georgia, "Times New Roman", serif;
+}

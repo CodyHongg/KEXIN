@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "slots": {
+    "guqin": {
+      "type": "bgm",
+      "description": "细纹 · original instrumental loop of synthesized silk-string plucks and soft sympathetic drones.",
+      "kind": "loop",
+      "category": "music",
+      "spatial": false,
+      "generated": {
+        "status": "ready",
+        "resource": "assets/audio/guqin/slow-grain.mp3",
+        "sha256": "ae2b3b9942e25b3e9f9cd0538a6a2535e3203df377cff934a95940f72fba71b5"
+      },
+      "processing": {
+        "policyVersion": "active-rms-trim-v1",
+        "targetActiveRmsDbfs": -24,
+        "activeRmsDbfs": -24.445,
+        "samplePeakDbfs": -13.406,
+        "trimStartSeconds": 0,
+        "gainDb": 0.445
+      }
+    },
+    "rain": {
+      "type": "sfx",
+      "description": "Soft steady rain outside a wooden window at dusk, distant and muffled from indoors, no thunder.",
+      "kind": "loop",
+      "category": "ambience",
+      "spatial": false,
+      "generated": {
+        "status": "ready",
+        "resource": "assets/audio/rain.wav",
+        "sha256": "d59d4a07af4feca4975c947bdf110456c9448faf3dc88e27b944e87bb049c60b"
+      }
+    },
+    "cut": {
+      "type": "sfx",
+      "description": "Very short intimate quiet dry leather incision with a swivel blade, soft gritty scrape.",
+      "kind": "oneshot",
+      "category": "movement",
+      "spatial": false,
+      "generated": {
+        "status": "ready",
+        "resource": "assets/audio/cut.wav",
+        "sha256": "15fc2ae546b5fcd116b64fd9a7cdfa730ca4f7d467cb99c196d47735774610f8"
+      }
+    },
+    "stamp": {
+      "type": "sfx",
+      "description": "Single low soft woody tok from a hefty wooden mallet striking a punch over leather, close and short.",
+      "kind": "oneshot",
+      "category": "impact",
+      "spatial": false,
+      "generated": {
+        "status": "ready",
+        "resource": "assets/audio/stamp.wav",
+        "sha256": "3cfd08f4e22247d4c3f52356f027494ad1fe815ce26b29ce860fc50b82380583"
+      }
+    },
+    "pulse": {
+      "type": "sfx",
+      "description": "A very soft rounded hand drum pulse, one gentle low hit and natural decay, no rhythm sequence.",
+      "kind": "oneshot",
+      "category": "musical_cue",
+      "spatial": false,
+      "generated": {
+        "status": "ready",
+        "resource": "assets/audio/pulse.wav",
+        "sha256": "d556e74d69862f1fe0454865b87671872e7a26c86d9f64ebf76dc45427bc8894"
+      }
+    }
+  }
+}

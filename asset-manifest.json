@@ -1,0 +1,4570 @@
+{
+  "schemaVersion": 1,
+  "slots": {
+    "bench": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/bench.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/bench.glb",
+        "sha256": "d7fb75c12b27f6fc4a42b26341c4740fd080ab1789b4c21014c1a386573e1885",
+        "transform": {
+          "scale": [
+            6.989852029956665,
+            2.7288159124402585,
+            8.20000024437905
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            -1.221895254310824e-07,
+            0.47,
+            7.481950560425458e-24
+          ]
+        },
+        "renderQuality": {
+          "taskId": "2821c3c5-c374-44f5-b5d8-8d3b7ea78be7",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u53f0\u9762\u5e73\u6574\uff0c\u6728\u677f\u63a5\u7f1d\u81ea\u7136\uff0c\u56f4\u677f\u4e0e\u684c\u817f\u8fde\u63a5\u5b8c\u6574\u3002\u6728\u7eb9\u8fde\u8d2f\uff0c\u672a\u89c1\u660e\u663e\u7834\u6d1e\u3001\u51e0\u4f55\u53d8\u5f62\u6216\u7eb9\u7406\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 45000,
+          "actual": 44081,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.31474199891090393,
+            -0.1722358763217926,
+            -0.5
+          ],
+          "max": [
+            0.31474199891090393,
+            0.1722358763217926,
+            0.4999999701976776
+          ]
+        },
+        "shownSize": [
+          8.2,
+          0.94,
+          4.4
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 44081,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 17629,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 5499,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": null,
+          "after": null
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#4e2a18"
+      },
+      "bounds": {
+        "width": 8.2,
+        "height": 0.94,
+        "depth": 4.4
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          8.2,
+          0.94,
+          4.4
+        ]
+      },
+      "polyBudget": 45000,
+      "detail": "hero",
+      "fitMode": "axes",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 45000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The broad plank top, rounded board edges, apron, and thick legs suit a textured volumetric model.",
+        "faces": 45000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 45000,
+          "declaration": 45000,
+          "cap": 45000,
+          "policy": 500000,
+          "tail": 2000000,
+          "constrained": 45000,
+          "granted": 45000
+        }
+      }
+    },
+    "mat": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/mat.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/mat.glb",
+        "sha256": "c31f6371b7595695dff1695e17555ebe8a3ee3ed49854e47c973f52dbd7f25f9",
+        "transform": {
+          "scale": [
+            5.75767225409085,
+            0.24695708265554156,
+            6.52
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.0225,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "fb52f311-9e16-46ec-942d-44c4d9936d9d",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u57ab\u9762\u5e73\u6574\u8fde\u7eed\uff0c\u56db\u5468\u5305\u8fb9\u4e0e\u7f1d\u7ebf\u6e05\u6670\uff0c\u6697\u7ea2\u6591\u9a73\u5448\u81ea\u7136\u78e8\u635f\u6548\u679c\uff0c\u672a\u89c1\u660e\u663e\u7834\u6d1e\u3001\u53d8\u5f62\u6216\u8d34\u56fe\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 16000,
+          "actual": 14926,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.32217881083488464,
+            -0.09110894799232483,
+            -0.5
+          ],
+          "max": [
+            0.32217881083488464,
+            0.09110894799232483,
+            0.5
+          ]
+        },
+        "shownSize": [
+          6.52,
+          0.045,
+          3.7099999999999995
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 14926,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 6406,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 2079,
+            "mode": "vcolor-baked"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": null,
+          "after": null
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#632a29"
+      },
+      "bounds": {
+        "width": 6.52,
+        "height": 0.045,
+        "depth": 3.71
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          6.52,
+          0.045,
+          3.71
+        ]
+      },
+      "polyBudget": 45000,
+      "detail": "hero",
+      "fitMode": "axes",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 16000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The continuous rectangular surface suits a thin solid model, with stitching and wear represented in the texture.",
+        "faces": 16000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 16000,
+          "declaration": 45000,
+          "cap": 16000,
+          "policy": 500000,
+          "tail": 1977500,
+          "constrained": 16000,
+          "granted": 16000
+        }
+      }
+    },
+    "lantern": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/lantern.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/lantern.glb",
+        "sha256": "fb21386e29b3f10eb715d36b05c23044eb6964032c45fd7ab472a191ac6f41b7",
+        "transform": {
+          "scale": [
+            1.5429648135835807,
+            1.78,
+            1.5429648135835807
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.89,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "76672b61-e468-4d99-9b49-c953cea42997",
+          "verdict": "broken",
+          "retryWorthiness": "must_retry",
+          "severity": 3,
+          "confidence": "high",
+          "defectTypes": [
+            "large_mesh_hole_or_tear"
+          ],
+          "retried": true,
+          "rejectedTaskId": "a8245ee1-dce5-44ab-ba73-2ecef179e043",
+          "reason": "\u706f\u7b3c\u4e3b\u4f53\u51e0\u4e4e\u6574\u9762\u7f3a\u5931\u706f\u7eb8\uff0c\u900f\u8fc7\u7acb\u67f1\u4e4b\u95f4\u7684\u5927\u9762\u79ef\u7a7a\u6d1e\u53ef\u76f4\u63a5\u770b\u5230\u80cc\u666f\uff0c\u53ea\u5269\u6728\u6846\u548c\u5e95\u5ea7\u3002"
+        },
+        "faces": {
+          "quota": 32000,
+          "actual": 31620,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.2430385947227478,
+            -0.5,
+            -0.2430385947227478
+          ],
+          "max": [
+            0.2430385947227478,
+            0.5,
+            0.2430385947227478
+          ]
+        },
+        "shownSize": [
+          0.75,
+          1.78,
+          0.75
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 31620,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 12648,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 4427,
+            "mode": "vcolor-baked"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.1536231962839762,
+          "after": 1.1536231962839762,
+          "rejected": {
+            "name": "y+90",
+            "gain": 1
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#eba256"
+      },
+      "bounds": {
+        "width": 0.84,
+        "height": 1.78,
+        "depth": 0.75
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.84,
+          1.78,
+          0.75
+        ]
+      },
+      "polyBudget": 45000,
+      "detail": "hero",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 32000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The curved frame and tiered foot are volumetric; the bamboo is painted on the paper panels.",
+        "faces": 32000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 32000,
+          "declaration": 45000,
+          "cap": 32000,
+          "policy": 500000,
+          "tail": 1853150,
+          "constrained": 32000,
+          "granted": 32000
+        }
+      }
+    },
+    "chest": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/chest.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/chest.glb",
+        "sha256": "91e4c5bc751d67ce370655e77c70d4f8ec08fd6eefa8b9b16b8c8137ae54b818",
+        "transform": {
+          "scale": [
+            0.7572286358618111,
+            0.7572286358618111,
+            0.7572286358618111
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.2376743630341733,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "1325c427-03f5-4218-a80e-aa2df7ce209f",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u53ef\u89c1\u7684\u7bb1\u4f53\u4e0e\u5706\u8fb9\u7bb1\u76d6\u8f6e\u5ed3\u5b8c\u6574\uff0c\u94c1\u6263\u548c\u62c9\u73af\u8fde\u63a5\u81ea\u7136\u3002\u6728\u7eb9\u8fde\u8d2f\uff0c\u677f\u7f1d\u4e0e\u8fb9\u7f18\u78e8\u635f\u7b26\u5408\u65e7\u6728\u7bb1\u5916\u89c2\uff0c\u672a\u89c1\u660e\u663e\u5b54\u6d1e\u6216\u7eb9\u7406\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 20000,
+          "actual": 20132,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.4027845561504364,
+            -0.3138739764690399,
+            -0.5
+          ],
+          "max": [
+            0.4027845561504364,
+            0.3138739764690399,
+            0.5
+          ]
+        },
+        "shownSize": [
+          0.7572286358618111,
+          0.4753487260683466,
+          0.61
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 20132,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 8052,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 3065,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.7828168878789807,
+          "after": 1.7828168878789807,
+          "rejected": {
+            "name": "x-90",
+            "gain": 0.9508196721311473
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#432618"
+      },
+      "bounds": {
+        "width": 1.35,
+        "height": 0.58,
+        "depth": 0.61
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.35,
+          0.58,
+          0.61
+        ]
+      },
+      "polyBudget": 20000,
+      "detail": "mid",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 20000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The rounded lid, timber body, and raised iron hardware suit a textured model.",
+        "faces": 20000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 20000,
+          "declaration": 20000,
+          "cap": 20000,
+          "policy": 500000,
+          "tail": 1938150,
+          "constrained": 20000,
+          "granted": 20000
+        }
+      }
+    },
+    "toolboard": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/toolboard.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/toolboard.glb",
+        "sha256": "4b81780c8500680da94c37876449f1088c5859f369dcac22806f87052129d983",
+        "transform": {
+          "scale": [
+            1.2751803768370864,
+            1.59,
+            1.8845790745055333
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.795,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "7e2337c5-9a5b-4bb1-9918-2837a1f5ebed",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u6728\u6846\u4e0e\u80cc\u677f\u5b8c\u6574\uff0c\u516d\u4ef6\u5de5\u5177\u8f6e\u5ed3\u6e05\u6670\uff0c\u6302\u94a9\u4e0e\u5de5\u5177\u8854\u63a5\u81ea\u7136\u3002\u6728\u7eb9\u548c\u91d1\u5c5e\u78e8\u635f\u7eb9\u7406\u8fde\u8d2f\uff0c\u672a\u89c1\u660e\u663e\u5b54\u6d1e\u3001\u53d8\u5f62\u6216\u7eb9\u7406\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 30000,
+          "actual": 27948,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.07449926435947418,
+            -0.5,
+            -0.4032730758190155
+          ],
+          "max": [
+            0.07449926435947418,
+            0.5,
+            0.4032730758190155
+          ]
+        },
+        "shownSize": [
+          1.52,
+          1.59,
+          0.19000000000000003
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 27948,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 11178,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 3913,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": null,
+          "after": null
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box"
+      },
+      "bounds": {
+        "width": 1.52,
+        "height": 1.59,
+        "depth": 0.19
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.52,
+          1.59,
+          0.19
+        ]
+      },
+      "polyBudget": 45000,
+      "detail": "hero",
+      "fitMode": "axes",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 30000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The wall frame and fixed tools have distinct front-facing volumes.",
+        "faces": 30000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 30000,
+          "declaration": 45000,
+          "cap": 30000,
+          "policy": 500000,
+          "tail": 1737650,
+          "constrained": 30000,
+          "granted": 30000
+        }
+      }
+    },
+    "hide": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/hide.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/hide.glb",
+        "sha256": "269799eae7845f2605a9d2ef40f37c7c5aa518fa487b766225d6d316fec15475",
+        "transform": {
+          "scale": [
+            0.5393012755430228,
+            0.5393012755430228,
+            0.5393012755430228
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            -0.2696506377715114,
+            0
+          ]
+        },
+        "faces": {
+          "quota": 20000,
+          "actual": 21964,
+          "instances": 2,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.2132388800382614,
+            -0.5,
+            -0.2733268141746521
+          ],
+          "max": [
+            0.2132388800382614,
+            0.5,
+            0.2733268141746521
+          ]
+        },
+        "shownSize": [
+          0.29481099904900127,
+          0.5393012755430228,
+          0.22999999999999998
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 10982,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 3500,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 3.2634819901507837,
+          "after": 3.2634819901507837,
+          "rejected": {
+            "name": "y+90",
+            "gain": 0.6229674512559011
+          }
+        }
+      },
+      "variantCount": 3,
+      "variants": [
+        {
+          "id": "v1",
+          "generated": {
+            "status": "ready",
+            "failReason": null,
+            "resource": "assets/generated/hide.glb",
+            "sha256": "269799eae7845f2605a9d2ef40f37c7c5aa518fa487b766225d6d316fec15475",
+            "transform": {
+              "scale": [
+                0.5393012755430228,
+                0.5393012755430228,
+                0.5393012755430228
+              ],
+              "rotationY": -1.5707963267948966,
+              "offset": [
+                0,
+                -0.2696506377715114,
+                0
+              ]
+            },
+            "faces": {
+              "quota": 20000,
+              "actual": 21964,
+              "instances": 2,
+              "boundBy": "proposal"
+            },
+            "localAabb": {
+              "min": [
+                -0.2132388800382614,
+                -0.5,
+                -0.2733268141746521
+              ],
+              "max": [
+                0.2132388800382614,
+                0.5,
+                0.2733268141746521
+              ]
+            },
+            "shownSize": [
+              0.29481099904900127,
+              0.5393012755430228,
+              0.22999999999999998
+            ],
+            "lodTiers": [
+              {
+                "level": 0,
+                "triangles": 10982,
+                "mode": "original"
+              },
+              {
+                "level": 1,
+                "triangles": 3500,
+                "mode": "uv-safe"
+              }
+            ],
+            "axisFit": {
+              "name": null,
+              "gain": 1,
+              "before": 3.2634819901507837,
+              "after": 3.2634819901507837,
+              "rejected": {
+                "name": "y+90",
+                "gain": 0.6229674512559011
+              }
+            }
+          }
+        },
+        {
+          "id": "v2",
+          "generated": {
+            "status": "ready",
+            "failReason": null,
+            "resource": "assets/generated/hide__variant__v2.glb",
+            "sha256": "bf4d93de50416bf0512d2957f2624da0cdc0d936f2280530e5899f88ebf2999a",
+            "transform": {
+              "scale": [
+                0.432332421259397,
+                0.432332421259397,
+                0.432332421259397
+              ],
+              "rotationY": -1.5707963267948966,
+              "offset": [
+                0,
+                -0.2161662106296985,
+                0
+              ]
+            },
+            "renderQuality": {
+              "taskId": "89732663-d0a2-4ca0-9032-afd58d8cee43",
+              "verdict": "broken",
+              "retryWorthiness": "consider_retry",
+              "severity": 2,
+              "confidence": "high",
+              "defectTypes": [
+                "large_mesh_hole_or_tear"
+              ],
+              "retried": false,
+              "reason": "\u53f3\u4fa7\u5782\u8936\u4e2d\u4e0b\u6bb5\u6709\u8fde\u7eed\u7684\u9636\u68af\u72b6\u7834\u53e3\uff0c\u900f\u51fa\u80cc\u666f\uff0c\u53ea\u5269\u4e00\u6761\u7ec6\u957f\u5916\u7f18\u76f8\u8fde\u3002\u7834\u635f\u96c6\u4e2d\u5728\u4fa7\u7f18\uff0c\u6b63\u9762\u4e3b\u4f53\u4ecd\u5b8c\u6574\u3002"
+            },
+            "faces": {
+              "quota": 20000,
+              "actual": 17910,
+              "instances": 2,
+              "boundBy": "proposal"
+            },
+            "localAabb": {
+              "min": [
+                -0.2659990191459656,
+                -0.5,
+                -0.2669760584831238
+              ],
+              "max": [
+                0.2659990191459656,
+                0.5,
+                0.2669760584831238
+              ]
+            },
+            "shownSize": [
+              0.23084481156459857,
+              0.432332421259397,
+              0.23
+            ],
+            "lodTiers": [
+              {
+                "level": 0,
+                "triangles": 8955,
+                "mode": "original"
+              },
+              {
+                "level": 1,
+                "triangles": 3133,
+                "mode": "uv-safe"
+              }
+            ],
+            "axisFit": {
+              "name": null,
+              "gain": 1,
+              "before": 4.071999685108602,
+              "after": 4.071999685108602,
+              "rejected": {
+                "name": "y+90",
+                "gain": 0.9926940900172577
+              }
+            }
+          }
+        },
+        {
+          "id": "v3",
+          "generated": {
+            "status": "ready",
+            "failReason": null,
+            "resource": "assets/generated/hide__variant__v3.glb",
+            "sha256": "7d42f2e7d89bfcd442f6b0bbc66abf947e2c569f9b7b5594e025dc9a39483d56",
+            "transform": {
+              "scale": [
+                0.6813458575291067,
+                0.6813458575291067,
+                0.6813458575291067
+              ],
+              "rotationY": -1.5707963267948966,
+              "offset": [
+                0,
+                -0.34067292876455335,
+                0
+              ]
+            },
+            "renderQuality": {
+              "taskId": "2ca69019-8626-42ab-ba40-b0d73b2c8da1",
+              "verdict": "minor_flaw",
+              "retryWorthiness": "no_retry",
+              "severity": 1,
+              "confidence": "high",
+              "defectTypes": [],
+              "retried": false,
+              "reason": "\u60ac\u6302\u76ae\u9769\u7684\u7ec6\u957f\u8f6e\u5ed3\u548c\u5782\u8936\u8fde\u8d2f\uff0c\u76ae\u7eb9\u6574\u4f53\u6e05\u6670\u3002\u6b63\u9762\u4ec5\u6709\u51e0\u5904\u7ec6\u5c0f\u6697\u75d5\uff0c\u672a\u89c1\u660e\u663e\u8d2f\u7a7f\u7834\u6d1e\u6216\u5927\u9762\u79ef\u7eb9\u7406\u62c9\u4f38\u3002"
+            },
+            "faces": {
+              "quota": 20000,
+              "actual": 20970,
+              "instances": 2,
+              "boundBy": "proposal"
+            },
+            "localAabb": {
+              "min": [
+                -0.16878359019756317,
+                -0.5,
+                -0.19125549495220184
+              ],
+              "max": [
+                0.16878359019756317,
+                0.5,
+                0.19125549495220184
+              ]
+            },
+            "shownSize": [
+              0.2606222784307234,
+              0.6813458575291067,
+              0.23
+            ],
+            "lodTiers": [
+              {
+                "level": 0,
+                "triangles": 10485,
+                "mode": "original"
+              },
+              {
+                "level": 1,
+                "triangles": 3499,
+                "mode": "uv-safe"
+              }
+            ],
+            "axisFit": {
+              "name": null,
+              "gain": 1,
+              "before": 3.6067522917073394,
+              "after": 3.6067522917073394,
+              "rejected": {
+                "name": "y+90",
+                "gain": 0.7788119338599391
+              }
+            }
+          }
+        }
+      ],
+      "emergency": {
+        "primitive": "box",
+        "color": "#6b3924"
+      },
+      "bounds": {
+        "width": 0.94,
+        "height": 1.76,
+        "depth": 0.23
+      },
+      "origin": "top-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.94,
+          1.76,
+          0.23
+        ]
+      },
+      "polyBudget": 10000,
+      "detail": "mid",
+      "instanceCount": 4,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 10000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002",
+        "faces": 10000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 10000,
+          "declaration": 10000,
+          "cap": 10000,
+          "policy": 200000,
+          "tail": 943075,
+          "constrained": 10000,
+          "granted": 10000
+        }
+      }
+    },
+    "strap": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/strap.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/strap.glb",
+        "sha256": "152865d6452d36dcbaa6d4a5b2d72ec531b92fa018e7bb5a3daffa5bc6b83ce6",
+        "transform": {
+          "scale": [
+            0.6755775828067175,
+            0.6755775828067175,
+            0.6755775828067175
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            -0.33778879140335877,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "45b346c1-80b3-4982-8e4d-30f6deac657b",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u76ae\u5e26\u8f6e\u5ed3\u8fde\u7eed\uff0c\u5706\u5c3e\u5b8c\u6574\uff0c\u76ae\u9769\u7eb9\u7406\u81ea\u7136\u3002\u4e0a\u7aef\u94c1\u73af\u4e0e\u76ae\u5e26\u8854\u63a5\u5408\u7406\uff0c\u73af\u5185\u9542\u7a7a\u5c5e\u4e8e\u6b63\u5e38\u7ed3\u6784\u3002"
+        },
+        "faces": {
+          "quota": 7000,
+          "actual": 6704,
+          "instances": 2,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.07401074469089508,
+            -0.5,
+            -0.08622374385595322
+          ],
+          "max": [
+            0.07401074469089508,
+            0.5,
+            0.08622374385595322
+          ]
+        },
+        "shownSize": [
+          0.11650165690950087,
+          0.6755775828067175,
+          0.1
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 3352,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 1172,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.9390815109014512,
+          "after": 1.9390815109014512,
+          "rejected": {
+            "name": "y+90",
+            "gain": 0.7565563530637713
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "cylinder"
+      },
+      "bounds": {
+        "width": 0.22,
+        "height": 1.31,
+        "depth": 0.1
+      },
+      "origin": "top-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.22,
+          1.31,
+          0.1
+        ]
+      },
+      "polyBudget": 3536,
+      "detail": "prop",
+      "instanceCount": 2,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 3500 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The leather curve and thickness suit a model with an open iron ring.",
+        "faces": 3500,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 3536,
+          "declaration": 3536,
+          "cap": 3536,
+          "policy": 200000,
+          "tail": 870575,
+          "constrained": 3536,
+          "granted": 3500
+        }
+      }
+    },
+    "scroll": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/scroll.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/scroll.glb",
+        "sha256": "2a43ff21509e5747bd13cee4a664e14c55ea78093ac5b496728f199675fa0f96",
+        "transform": {
+          "scale": [
+            1.9495238495715428,
+            1.9495238495715428,
+            1.9495238495715428
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            -0.9747619247857714,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "47dc30d0-9d5b-4ea7-83de-c459c85859bf",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u5377\u9762\u8fde\u7eed\u5b8c\u6574\uff0c\u4e0a\u4e0b\u6728\u8f74\u4e0e\u6302\u7ef3\u8fde\u63a5\u81ea\u7136\u3002\u7eb8\u9762\u867d\u6709\u6591\u9a73\u892a\u8272\uff0c\u4f46\u672a\u89c1\u660e\u663e\u7684\u7eb9\u7406\u62c9\u4f38\u3001\u7834\u6d1e\u6216\u51e0\u4f55\u53d8\u5f62\u3002"
+        },
+        "faces": {
+          "quota": 10000,
+          "actual": 11013,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.02564728818833828,
+            -0.5,
+            -0.24938935041427612
+          ],
+          "max": [
+            0.02564728818833828,
+            0.5,
+            0.24938935041427612
+          ]
+        },
+        "shownSize": [
+          0.9723809729235721,
+          1.9495238495715428,
+          0.1
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 11013,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 3482,
+            "mode": "vcolor-baked"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.29728639666157,
+          "after": 1.29728639666157,
+          "rejected": {
+            "name": "y+90",
+            "gain": 0.012128489784682695
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box"
+      },
+      "bounds": {
+        "width": 1.1,
+        "height": 1.7,
+        "depth": 0.1
+      },
+      "origin": "top-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.1,
+          1.7,
+          0.1
+        ]
+      },
+      "polyBudget": 20000,
+      "detail": "mid",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 10000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The paper profile and cylindrical rods provide the geometry; the landscape is surface artwork.",
+        "faces": 10000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 10000,
+          "declaration": 20000,
+          "cap": 10000,
+          "policy": 500000,
+          "tail": 1800150,
+          "constrained": 10000,
+          "granted": 10000
+        }
+      }
+    },
+    "jar": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/jar.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/jar.glb",
+        "sha256": "01baf845a789bbe7da9f8d9c83f77ca759dabf92f5990664b1f86d414478ca4f",
+        "transform": {
+          "scale": [
+            0.9865060033849973,
+            0.9865060033849973,
+            0.9865060033849973
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.49325300169249864,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "a4b56586-d916-49f7-8cc3-7bb625aca58b",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u7f50\u8eab\u8f6e\u5ed3\u5b8c\u6574\uff0c\u76d6\u6cbf\u4e0e\u77ed\u9888\u5bf9\u5408\u81ea\u7136\uff0c\u672a\u89c1\u5b54\u6d1e\u6216\u8131\u843d\u90e8\u4ef6\u3002\u84dd\u8272\u82b1\u7eb9\u7684\u6591\u9a73\u4e0e\u91c9\u9762\u78e8\u635f\u4e00\u81f4\uff0c\u672a\u89c1\u660e\u663e\u8d34\u56fe\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 18000,
+          "actual": 18306,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.3446507155895233,
+            -0.5,
+            -0.3378114402294159
+          ],
+          "max": [
+            0.3446507155895233,
+            0.5,
+            0.3378114402294159
+          ]
+        },
+        "shownSize": [
+          0.6665060275969019,
+          0.9865060033849973,
+          0.68
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 18306,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 7322,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 2562,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.2903572347976358,
+          "after": 1.2903572347976358,
+          "rejected": {
+            "name": "y+90",
+            "gain": 1
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "sphere",
+        "color": "#b9b2a0"
+      },
+      "bounds": {
+        "width": 0.68,
+        "height": 0.78,
+        "depth": 0.68
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.68,
+          0.78,
+          0.68
+        ]
+      },
+      "polyBudget": 45000,
+      "detail": "hero",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 18000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The bulbous belly, domed lid, and knob define a solid ceramic silhouette.",
+        "faces": 18000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 18000,
+          "declaration": 45000,
+          "cap": 18000,
+          "policy": 500000,
+          "tail": 1876150,
+          "constrained": 18000,
+          "granted": 18000
+        }
+      }
+    },
+    "bowl": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/bowl.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/bowl.glb",
+        "sha256": "10be8300c87d04cda13c3123889bfd3e81fb13fe8a13b4ac01b2338f917506b5",
+        "transform": {
+          "scale": [
+            0.88,
+            0.88,
+            0.88
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.2108646821975708,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "d724c23d-28c1-45a5-bc8a-6a4beb42ebda",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u7897\u6cbf\u3001\u7897\u8eab\u548c\u5708\u8db3\u8f6e\u5ed3\u8fde\u8d2f\uff0c\u7ea2\u8272\u67d3\u6db2\u4f4d\u4e8e\u7897\u6cbf\u4e0b\u65b9\u3002\u91c9\u9762\u7eb9\u7406\u81ea\u7136\uff0c\u672a\u89c1\u660e\u663e\u7834\u6d1e\u3001\u62c9\u4f38\u6216\u8131\u79bb\u90e8\u4ef6\u3002"
+        },
+        "faces": {
+          "quota": 34500,
+          "actual": 33213,
+          "instances": 3,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.5,
+            -0.2396189570426941,
+            -0.5
+          ],
+          "max": [
+            0.5,
+            0.2396189570426941,
+            0.5
+          ]
+        },
+        "shownSize": [
+          0.88,
+          0.4217293643951416,
+          0.88
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 11071,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 3499,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.5619606088708946,
+          "after": 1.5619606088708946,
+          "rejected": {
+            "name": "y+90",
+            "gain": 1
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "cylinder",
+        "color": "#5e6054"
+      },
+      "bounds": {
+        "width": 0.88,
+        "height": 0.27,
+        "depth": 0.88
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.88,
+          0.27,
+          0.88
+        ]
+      },
+      "polyBudget": 11547,
+      "detail": "mid",
+      "instanceCount": 3,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 11500 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The thick rim, foot, and recessed dye surface need visible depth from above.",
+        "faces": 11500,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 11547,
+          "declaration": 11547,
+          "cap": 11547,
+          "policy": 133333.33333333334,
+          "tail": 656500,
+          "constrained": 11547,
+          "granted": 11500
+        }
+      }
+    },
+    "lid": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/lid.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/lid.glb",
+        "sha256": "f3b1cfe79953bbe4434a085a066e3828d7a7e3bb6f32d5e7829665a925724a00",
+        "transform": {
+          "scale": [
+            0.43,
+            0.43,
+            0.43
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.08209090769290923,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "f8aa55c8-8f8a-4634-a0d1-c791c4402146",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u5706\u76d6\u8f6e\u5ed3\u5b8c\u6574\uff0c\u76d6\u94ae\u4e0e\u76d6\u9762\u8854\u63a5\u81ea\u7136\uff0c\u672a\u89c1\u7834\u6d1e\u6216\u660e\u663e\u53d8\u5f62\u3002\u91c9\u9762\u8fde\u8d2f\uff0c\u8fb9\u7f18\u78e8\u635f\u7b26\u5408\u9884\u671f\u3002"
+        },
+        "faces": {
+          "quota": 5000,
+          "actual": 4664,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.5,
+            -0.19090908765792847,
+            -0.4995085895061493
+          ],
+          "max": [
+            0.5,
+            0.19090908765792847,
+            0.4995085895061493
+          ]
+        },
+        "shownSize": [
+          0.4295773869752884,
+          0.16418181538581847,
+          0.43
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 4664,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 1632,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.565174623477166,
+          "after": 1.565174623477166,
+          "rejected": {
+            "name": "y+90",
+            "gain": 1
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "cylinder",
+        "color": "#b8a683"
+      },
+      "bounds": {
+        "width": 0.43,
+        "height": 0.105,
+        "depth": 0.43
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.43,
+          0.105,
+          0.43
+        ]
+      },
+      "polyBudget": 5000,
+      "detail": "prop",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 5000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The low knob and worn ceramic rim give the shallow lid a clear three-dimensional profile.",
+        "faces": 5000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 5000,
+          "declaration": 5000,
+          "cap": 5000,
+          "policy": 500000,
+          "tail": 1837150,
+          "constrained": 5000,
+          "granted": 5000
+        }
+      }
+    },
+    "brushpot": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/brushpot.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/brushpot.glb",
+        "sha256": "0876ac9612f2b17f9fef6cc0a3010cb7e07d51f412daf958bd44d38262ee584b",
+        "transform": {
+          "scale": [
+            0.9082826967154556,
+            0.9082826967154556,
+            0.9082826967154556
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.4541413483577278,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "7367d8d2-bb81-4d40-a3ce-ae91c884cc32",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u7b52\u8eab\u4e0e\u5e95\u5ea7\u8f6e\u5ed3\u5b8c\u6574\uff0c\u6ce2\u6d6a\u5f62\u7b52\u53e3\u539a\u5ea6\u6e05\u695a\uff0c\u5f00\u53e3\u7b26\u5408\u7b14\u7b52\u7ed3\u6784\u3002\u4e09\u652f\u6bdb\u7b14\u5f62\u4f53\u8fde\u8d2f\uff0c\u7b52\u8eab\u82b1\u7eb9\u672a\u89c1\u660e\u663e\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 28200,
+          "actual": 29462,
+          "instances": 2,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.2972642779350281,
+            -0.5,
+            -0.2420615553855896
+          ],
+          "max": [
+            0.2972642779350281,
+            0.5,
+            0.2420615553855896
+          ]
+        },
+        "shownSize": [
+          0.4397206445935219,
+          0.9082826967154556,
+          0.54
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 14731,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 5891,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 2061,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.34319414474346,
+          "after": 1.34319414474346,
+          "rejected": {
+            "name": "y+90",
+            "gain": 1.037037037037037
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "cylinder",
+        "color": "#805b32"
+      },
+      "bounds": {
+        "width": 0.56,
+        "height": 1.22,
+        "depth": 0.54
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.56,
+          1.22,
+          0.54
+        ]
+      },
+      "polyBudget": 14142,
+      "detail": "mid",
+      "instanceCount": 2,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 14100 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The thick scalloped lip and spaced brush handles are distinct three-dimensional forms.",
+        "faces": 14100,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 14142,
+          "declaration": 14142,
+          "cap": 14142,
+          "policy": 200000,
+          "tail": 976125,
+          "constrained": 14142,
+          "granted": 14100
+        }
+      }
+    },
+    "rack": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/rack.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/rack.glb",
+        "sha256": "3601fc3d9a4f7b14be3120ae8a72976b5fd6a0e1246df841d8c3a139de240d9d",
+        "transform": {
+          "scale": [
+            1.651361399624863,
+            0.8312690621092328,
+            2.02
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.12,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "b76d62b3-3d84-4ac3-8b1e-aaa67e885a35",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u6728\u8d28\u4e3b\u4f53\u8f6e\u5ed3\u5b8c\u6574\uff0c\u9876\u9762\u516d\u4e2a\u7a7a\u5b54\u6392\u5217\u6210\u4e00\u6761\u76f4\u7ebf\uff0c\u5747\u4e3a\u9884\u671f\u5f00\u5b54\u3002\u6728\u7eb9\u8fde\u8d2f\uff0c\u8fb9\u7f18\u78e8\u635f\u81ea\u7136\uff0c\u672a\u89c1\u660e\u663e\u6495\u88c2\u6216\u7eb9\u7406\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 20000,
+          "actual": 20257,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.1453346312046051,
+            -0.1443575918674469,
+            -0.5
+          ],
+          "max": [
+            0.1453346312046051,
+            0.1443575918674469,
+            0.5
+          ]
+        },
+        "shownSize": [
+          2.02,
+          0.24,
+          0.48
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 20257,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 8103,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 2835,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": null,
+          "after": null
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#5b3420"
+      },
+      "bounds": {
+        "width": 2.02,
+        "height": 0.24,
+        "depth": 0.48
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          2.02,
+          0.24,
+          0.48
+        ]
+      },
+      "polyBudget": 20000,
+      "detail": "mid",
+      "fitMode": "axes",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 20000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The beveled timber block suits a model, with all six bores kept visibly open.",
+        "faces": 20000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 20000,
+          "declaration": 20000,
+          "cap": 20000,
+          "policy": 500000,
+          "tail": 1810150,
+          "constrained": 20000,
+          "granted": 20000
+        }
+      }
+    },
+    "practice": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/practice.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/practice.glb",
+        "sha256": "d7e403fadb9b5f45d8737c687acadb97ef57f4969b872ef8c3bad433d1cef41b",
+        "transform": {
+          "scale": [
+            1.1262304452900829,
+            0.16882473473914192,
+            1.28
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.020000000628921148,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "6671c310-c0fe-48ef-a4fb-629f254aef9e",
+          "verdict": "broken",
+          "retryWorthiness": "consider_retry",
+          "severity": 2,
+          "confidence": "high",
+          "defectTypes": [
+            "large_mesh_hole_or_tear"
+          ],
+          "retried": false,
+          "reason": "\u76ae\u7247\u524d\u7f18\u5185\u4fa7\u6709\u4e00\u5904\u6e05\u6670\u7684\u591a\u8fb9\u5f62\u7a7f\u5b54\uff0c\u76f4\u63a5\u9732\u51fa\u80cc\u666f\uff0c\u4e0e\u5916\u7f18\u7684\u81ea\u7136\u6495\u88c2\u548c\u8868\u9762\u7684\u96d5\u523b\u51f9\u75d5\u4e0d\u540c\u3002\u7f3a\u635f\u8f83\u5c40\u90e8\uff0c\u4e3b\u4f53\u4ecd\u5b8c\u6574\u3002"
+        },
+        "faces": {
+          "quota": 20000,
+          "actual": 23745,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.32852956652641296,
+            -0.11846605688333511,
+            -0.5
+          ],
+          "max": [
+            0.32852956652641296,
+            0.11846604943275452,
+            0.5
+          ]
+        },
+        "shownSize": [
+          1.28,
+          0.04,
+          0.74
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 23745,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 11883,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 3322,
+            "mode": "vcolor-baked"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": null,
+          "after": null
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#a1653b"
+      },
+      "bounds": {
+        "width": 1.28,
+        "height": 0.04,
+        "depth": 0.74
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.28,
+          0.04,
+          0.74
+        ]
+      },
+      "polyBudget": 20000,
+      "detail": "mid",
+      "fitMode": "axes",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 20000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The torn perimeter and three actual depressions need shallow geometry visible from above.",
+        "faces": 20000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 20000,
+          "declaration": 20000,
+          "cap": 20000,
+          "policy": 500000,
+          "tail": 1820150,
+          "constrained": 20000,
+          "granted": 20000
+        }
+      }
+    },
+    "offcut": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/offcut.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/offcut.glb",
+        "sha256": "c1895260e56dc85cbae2d3901fb5b42b9228ef90ab8ff17895c14c862f0f08f9",
+        "transform": {
+          "scale": [
+            0.79,
+            0.79,
+            0.79
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0.07737909056246281,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "75372c09-0483-491e-a847-863b2edfad70",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u76ae\u9769\u6761\u8f6e\u5ed3\u8fde\u7eed\uff0c\u6d45\u8272\u5207\u8fb9\u548c\u8868\u9762\u7eb9\u7406\u81ea\u7136\u3002\u5377\u66f2\u7aef\u7684\u7a7a\u9699\u7531\u7ffb\u5377\u5f62\u6210\uff0c\u5e76\u975e\u7834\u6d1e\u3002"
+        },
+        "faces": {
+          "quota": 5000,
+          "actual": 5700,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.1453346312046051,
+            -0.09794821590185165,
+            -0.5
+          ],
+          "max": [
+            0.1453346312046051,
+            0.09794821590185165,
+            0.5
+          ]
+        },
+        "shownSize": [
+          0.22962871730327608,
+          0.15475818112492562,
+          0.79
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 5700,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 1994,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": "y+90",
+          "gain": 4.356358377081284,
+          "before": 7.549626769118299,
+          "after": 1.7330132453832858
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#743919"
+      },
+      "bounds": {
+        "width": 0.36,
+        "height": 0.14,
+        "depth": 0.79
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.36,
+          0.14,
+          0.79
+        ]
+      },
+      "polyBudget": 5000,
+      "detail": "prop",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 5000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The curled end and exposed leather edge depend on three-dimensional thickness.",
+        "faces": 5000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 5000,
+          "declaration": 5000,
+          "cap": 5000,
+          "policy": 500000,
+          "tail": 1822650,
+          "constrained": 5000,
+          "granted": 5000
+        }
+      }
+    },
+    "cloth": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/cloth.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/cloth.glb",
+        "sha256": "a137cc7c5c2462f1601128a9806c3dc8ac20867d71e15eac9f17e67d65354579",
+        "transform": {
+          "scale": [
+            1.22,
+            1.22,
+            1.22
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.20949192583560944,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "81e65d89-4f2b-4b1a-b815-c08670bf5efa",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u5e03\u6599\u53e0\u5c42\u548c\u8936\u76b1\u81ea\u7136\uff0c\u7c97\u7ec7\u7eb9\u7406\u8fde\u8d2f\uff1b\u5c42\u95f4\u6697\u7f1d\u7b26\u5408\u6298\u53e0\u7ed3\u6784\uff0c\u672a\u89c1\u660e\u663e\u7834\u6d1e\u6216\u7eb9\u7406\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 32000,
+          "actual": 27794,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.5,
+            -0.1717146933078766,
+            -0.47997069358825684
+          ],
+          "max": [
+            0.5,
+            0.1717146933078766,
+            0.47997069358825684
+          ]
+        },
+        "shownSize": [
+          1.1711284923553467,
+          0.4189838516712189,
+          1.22
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 27794,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 11726,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 3889,
+            "mode": "vcolor-baked"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 2.839726250662521,
+          "after": 2.839726250662521,
+          "rejected": {
+            "name": "y+90",
+            "gain": 1.0409836065573772
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#6b5a4d"
+      },
+      "bounds": {
+        "width": 1.27,
+        "height": 0.16,
+        "depth": 1.22
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.27,
+          0.16,
+          1.22
+        ]
+      },
+      "polyBudget": 45000,
+      "detail": "hero",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 32000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The overlapping folds and thick uneven edges define a shallow but volumetric form.",
+        "faces": 32000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 32000,
+          "declaration": 45000,
+          "cap": 32000,
+          "policy": 500000,
+          "tail": 1928150,
+          "constrained": 32000,
+          "granted": 32000
+        }
+      }
+    },
+    "sponge": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/sponge.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/sponge.glb",
+        "sha256": "46735afcef76e014c0ded3faff66dd13db772c9a901d8b71912b5e85f3c184db",
+        "transform": {
+          "scale": [
+            0.5486097339205924,
+            0.5486097339205924,
+            0.5486097339205924
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.15772194351414964,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "697fca11-dd86-4511-b281-287eb7c57561",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u6d77\u7ef5\u5757\u4f53\u5b8c\u6574\uff0c\u8868\u9762\u51f9\u5b54\u4e0e\u4e0d\u89c4\u5219\u5706\u8fb9\u7b26\u5408\u5929\u7136\u6d77\u7ef5\u9020\u578b\uff0c\u672a\u89c1\u660e\u663e\u7834\u6d1e\u3001\u6495\u88c2\u6216\u7eb9\u7406\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 28000,
+          "actual": 31820,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.4374694526195526,
+            -0.28749388456344604,
+            -0.5
+          ],
+          "max": [
+            0.4374694526195526,
+            0.28749388456344604,
+            0.5
+          ]
+        },
+        "shownSize": [
+          0.5486097339205924,
+          0.3154438870282993,
+          0.4799999999999999
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 31820,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 12728,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 4454,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.3482471827802989,
+          "after": 1.3482471827802989,
+          "rejected": {
+            "name": "y+90",
+            "gain": 0.832682762889531
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "sphere",
+        "color": "#b38143"
+      },
+      "bounds": {
+        "width": 0.68,
+        "height": 0.29,
+        "depth": 0.48
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.68,
+          0.29,
+          0.48
+        ]
+      },
+      "polyBudget": 45000,
+      "detail": "hero",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 28000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The chunky body and ragged porous surface suit textured volume.",
+        "faces": 28000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 28000,
+          "declaration": 45000,
+          "cap": 28000,
+          "policy": 500000,
+          "tail": 1795150,
+          "constrained": 28000,
+          "granted": 28000
+        }
+      }
+    },
+    "knife": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/knife.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/knife.glb",
+        "sha256": "c65f815e0efdd3d77dd77c85aed4ccaecdf590ca2de72d2c5b7fa44b5f815d65",
+        "transform": {
+          "scale": [
+            1.5796785233486723,
+            1.840827373058938,
+            1.5796785233486723
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0.125,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "d0db3734-6143-432d-93db-982bbbe97a22",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u52fa\u5f62\u5200\u5934\u3001\u91d1\u5c5e\u5957\u73af\u4e0e\u6df1\u8272\u9632\u6ed1\u63e1\u67c4\u8854\u63a5\u5b8c\u6574\uff0c\u63e1\u67c4\u7eb9\u8def\u6e05\u6670\u3002\u53ef\u89c1\u8868\u9762\u65e0\u660e\u663e\u7834\u6d1e\u3001\u65ad\u88c2\u6216\u8d34\u56fe\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 28000,
+          "actual": 30897,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.07596482336521149,
+            -0.06790424883365631,
+            -0.5
+          ],
+          "max": [
+            0.07596482336521149,
+            0.06790424883365631,
+            0.5
+          ]
+        },
+        "shownSize": [
+          0.24,
+          0.25,
+          1.5796785233486723
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 30897,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 12359,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 4325,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.165317718668904,
+          "after": 1.165317718668904,
+          "rejected": {
+            "name": "y+90",
+            "gain": 0.02470413618503289
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#2d211b"
+      },
+      "bounds": {
+        "width": 0.24,
+        "height": 0.25,
+        "depth": 1.72
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.24,
+          0.25,
+          1.72
+        ]
+      },
+      "polyBudget": 45000,
+      "detail": "hero",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 28000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The angled metal tip, thin collar, and ribbed cylindrical grip form a rigid volumetric tool.",
+        "faces": 28000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 28000,
+          "declaration": 45000,
+          "cap": 28000,
+          "policy": 500000,
+          "tail": 1867150,
+          "constrained": 28000,
+          "granted": 28000
+        }
+      }
+    },
+    "mallet": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/mallet.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/mallet.glb",
+        "sha256": "0ee83beaeed8ce80cf01c0e9a92415ab9f1f18710de29cc96ccb1e55a64cd68d",
+        "transform": {
+          "scale": [
+            1.63,
+            1.63,
+            1.63
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0.2886541320383548,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "34b1a24c-c089-4fee-aa89-d3dd6216ec3a",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u9524\u5934\u4e0e\u624b\u67c4\u8f6e\u5ed3\u5b8c\u6574\uff0c\u63a5\u5408\u5904\u65e0\u660e\u663e\u7f1d\u9699\u3002\u6728\u7eb9\u548c\u78e8\u635f\u81ea\u7136\uff0c\u672a\u89c1\u7834\u6d1e\u3001\u8131\u843d\u90e8\u4ef6\u6216\u660e\u663e\u8d34\u56fe\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 24000,
+          "actual": 25653,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.1761113852262497,
+            -0.1770884245634079,
+            -0.5
+          ],
+          "max": [
+            0.1761113852262497,
+            0.1770884245634079,
+            0.5
+          ]
+        },
+        "shownSize": [
+          0.5741231158375739,
+          0.5773082640767097,
+          1.63
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 25653,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 10260,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 3590,
+            "mode": "vcolor-baked"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.6820073107196623,
+          "after": 1.6820073107196623,
+          "rejected": {
+            "name": "y+90",
+            "gain": 0.3343840324606101
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#704123"
+      },
+      "bounds": {
+        "width": 0.92,
+        "height": 0.55,
+        "depth": 1.63
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.92,
+          0.55,
+          1.63
+        ]
+      },
+      "polyBudget": 45000,
+      "detail": "hero",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 24000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The barrel head and fitted handle form a single solid silhouette.",
+        "faces": 24000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 24000,
+          "declaration": 45000,
+          "cap": 24000,
+          "policy": 500000,
+          "tail": 1834650,
+          "constrained": 24000,
+          "granted": 24000
+        }
+      }
+    },
+    "dye_brush": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/dye_brush.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/dye_brush.glb",
+        "sha256": "9824b94e19e234427b23960eb66bce3be4dc5679f98d0a785dbde64bf9e83c1e",
+        "transform": {
+          "scale": [
+            0.97,
+            0.97,
+            0.97
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0.03388128884136677,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "a0b6e174-4fb8-4a6f-ae85-0e673c46bf51",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u7ec6\u957f\u6728\u67c4\u3001\u91d1\u5c5e\u7b8d\u4e0e\u6df1\u8272\u5237\u6bdb\u8fde\u63a5\u5b8c\u6574\uff0c\u8f6e\u5ed3\u8fde\u7eed\uff0c\u672a\u89c1\u660e\u663e\u7834\u6d1e\u3001\u53d8\u5f62\u6216\u7eb9\u7406\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 12000,
+          "actual": 14937,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.03492916375398636,
+            -0.03492916375398636,
+            -0.5
+          ],
+          "max": [
+            0.03492916375398636,
+            0.03492916375398636,
+            0.5
+          ]
+        },
+        "shownSize": [
+          0.06776257768273354,
+          0.06776257768273354,
+          0.97
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 14937,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 8955,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 5623,
+            "mode": "vcolor-baked"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 2.066037107612469,
+          "after": 2.066037107612469,
+          "rejected": {
+            "name": "x-90",
+            "gain": 0.020831119141247748
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#876443"
+      },
+      "bounds": {
+        "width": 0.14,
+        "height": 0.14,
+        "depth": 0.97
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.14,
+          0.14,
+          0.97
+        ]
+      },
+      "polyBudget": 20000,
+      "detail": "mid",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 12000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The tapered handle, ferrule, and damp bristle bundle form a slender solid profile.",
+        "faces": 12000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 12000,
+          "declaration": 20000,
+          "cap": 12000,
+          "policy": 500000,
+          "tail": 1912150,
+          "constrained": 12000,
+          "granted": 12000
+        }
+      }
+    },
+    "stamp_fine": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/stamp_fine.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/stamp_fine.glb",
+        "sha256": "ee046c5502012416652972e45643e28a434b2d71e999bac8c2acbac149d87e94",
+        "transform": {
+          "scale": [
+            1.2299570527554915,
+            1.2299570527554915,
+            1.2299570527554915
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.6149785263777457,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "52983aa5-38bb-494d-8ab6-e9704fda240d",
+          "verdict": "minor_flaw",
+          "retryWorthiness": "no_retry",
+          "severity": 1,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u63e1\u67c4\u6eda\u82b1\u7565\u663e\u7c97\u7cd9\u4e14\u4e0d\u5747\u5300\uff0c\u4f46\u65b9\u5f62\u51b2\u5934\u3001\u6536\u7a84\u80a9\u90e8\u548c\u957f\u67c4\u8f6e\u5ed3\u5b8c\u6574\uff0c\u672a\u89c1\u660e\u663e\u7834\u6d1e\u6216\u53d8\u5f62\u3002"
+        },
+        "faces": {
+          "quota": 80000,
+          "actual": 88295,
+          "instances": 5,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.053004395216703415,
+            -0.5,
+            -0.056912556290626526
+          ],
+          "max": [
+            0.053004395216703415,
+            0.5,
+            0.056912556290626526
+          ]
+        },
+        "shownSize": [
+          0.14,
+          1.2299570527554915,
+          0.13038625944764762
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 17659,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 7064,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 2422,
+            "mode": "vcolor-baked"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.8342294412517763,
+          "after": 1.8342294412517763,
+          "rejected": {
+            "name": "y+90",
+            "gain": 1
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "cylinder",
+        "color": "#93908b"
+      },
+      "bounds": {
+        "width": 0.14,
+        "height": 0.72,
+        "depth": 0.14
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.14,
+          0.72,
+          0.14
+        ]
+      },
+      "polyBudget": 20125,
+      "detail": "hero",
+      "instanceCount": 5,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 16000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The square tip, shoulder, and cylindrical shaft need volume that reads upright and flipped.",
+        "faces": 16000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 16000,
+          "declaration": 20125,
+          "cap": 16000,
+          "policy": 80000,
+          "tail": 356230,
+          "constrained": 16000,
+          "granted": 16000
+        }
+      }
+    },
+    "stamp_broad": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/stamp_broad.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/stamp_broad.glb",
+        "sha256": "dbdfc8fc39d72724d1d9cf166ceaa000a11bc226533830b5a95d7603e53076c2",
+        "transform": {
+          "scale": [
+            1.0873210456148878,
+            1.0873210456148878,
+            1.0873210456148878
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.5436605228074439,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "d72381c2-60a5-4d0e-b7c4-d99a59216674",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u5bbd\u5203\u3001\u6eda\u82b1\u5706\u67f1\u67c4\u4e0e\u5e95\u5ea7\u8854\u63a5\u5b8c\u6574\uff0c\u5203\u53e3\u8f6e\u5ed3\u8fde\u8d2f\uff0c\u91d1\u5c5e\u7eb9\u7406\u6e05\u6670\u3002\u53ef\u89c1\u9762\u672a\u89c1\u660e\u663e\u5b54\u6d1e\u3001\u8131\u843d\u6216\u7eb9\u7406\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 12000,
+          "actual": 13968,
+          "instances": 1,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.05251587554812431,
+            -0.5,
+            -0.10576453059911728
+          ],
+          "max": [
+            0.05251587554812431,
+            0.5,
+            0.10576453059911728
+          ]
+        },
+        "shownSize": [
+          0.23,
+          1.0873210456148878,
+          0.1142032334247357
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 13968,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 5586,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 2000,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.777240355591232,
+          "after": 1.777240355591232,
+          "rejected": {
+            "name": "y+90",
+            "gain": 0.5371516696673422
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "cylinder",
+        "color": "#93908b"
+      },
+      "bounds": {
+        "width": 0.23,
+        "height": 0.75,
+        "depth": 0.14
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          0.23,
+          0.75,
+          0.14
+        ]
+      },
+      "polyBudget": 20000,
+      "detail": "mid",
+      "instanceCount": 1,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 12000 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The solid flared bevel and cylindrical shaft need volume, while texture can carry the knurling.",
+        "faces": 12000,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 12000,
+          "declaration": 20000,
+          "cap": 12000,
+          "policy": 500000,
+          "tail": 1690850,
+          "constrained": 12000,
+          "granted": 12000
+        }
+      }
+    },
+    "hall": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/hall.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/hall.glb",
+        "sha256": "ad97b3169b72a3c5bd5f1d61d7ccb0bbc735c20b269c5e69a1d1a1b71de5d7ad",
+        "transform": {
+          "scale": [
+            4.498901166185514,
+            4.498901166185514,
+            4.498901166185514
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            1.7439560564797856,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "58febb58-a49a-4f26-abff-2ac7e6a37906",
+          "verdict": "clean",
+          "retryWorthiness": "no_retry",
+          "severity": 0,
+          "confidence": "high",
+          "defectTypes": [],
+          "retried": false,
+          "reason": "\u74e6\u9762\u8fde\u7eed\uff0c\u5c4b\u810a\u4e0e\u7fd8\u6a90\u8f6e\u5ed3\u5b8c\u6574\uff0c\u6728\u67f1\u3001\u95e8\u7a97\u548c\u53f0\u57fa\u8854\u63a5\u81ea\u7136\u3002\u53ef\u89c1\u9762\u672a\u89c1\u660e\u663e\u7834\u6d1e\u3001\u8131\u843d\u6784\u4ef6\u6216\u7eb9\u7406\u62c9\u4f38\u3002"
+        },
+        "faces": {
+          "quota": 63600,
+          "actual": 56242,
+          "instances": 2,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.40009769797325134,
+            -0.38764044642448425,
+            -0.5
+          ],
+          "max": [
+            0.40009769797325134,
+            0.38764047622680664,
+            0.5
+          ]
+        },
+        "shownSize": [
+          4.498901166185514,
+          3.487912247037274,
+          3.6
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 28121,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 17401,
+            "mode": "uv-safe"
+          },
+          {
+            "level": 2,
+            "triangles": 3887,
+            "mode": "vcolor-baked"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.3905166347346378,
+          "after": 1.3905166347346378,
+          "rejected": {
+            "name": "x-90",
+            "gain": 1.0414247688325031
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#323448"
+      },
+      "bounds": {
+        "width": 6.2,
+        "height": 4.85,
+        "depth": 3.6
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          6.2,
+          4.85,
+          3.6
+        ]
+      },
+      "polyBudget": 31820,
+      "detail": "hero",
+      "instanceCount": 2,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 31800 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The sweeping roof, raised eaves, and timber facade are volumetric architectural forms; the lit lattice is localized detail.",
+        "faces": 31800,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 31820,
+          "declaration": 31820,
+          "cap": 31820,
+          "policy": 200000,
+          "tail": 831927.25,
+          "constrained": 31820,
+          "granted": 31800
+        }
+      }
+    },
+    "wing": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/wing.js"
+      },
+      "generated": {
+        "status": "ready",
+        "failReason": null,
+        "resource": "assets/generated/wing.glb",
+        "sha256": "c74d1d85a4068c2a3b5c116a36351efa0c2bd569a27fd6310339e6cc2a496f67",
+        "transform": {
+          "scale": [
+            2.921073785773656,
+            2.921073785773656,
+            2.921073785773656
+          ],
+          "rotationY": -1.5707963267948966,
+          "offset": [
+            0,
+            0.8316351224529687,
+            0
+          ]
+        },
+        "renderQuality": {
+          "taskId": "7446f92c-07d7-43ad-83ca-174e5979314c",
+          "verdict": "broken",
+          "retryWorthiness": "must_retry",
+          "severity": 3,
+          "confidence": "high",
+          "defectTypes": [
+            "severe_uv_stretch_or_texture_mush"
+          ],
+          "retried": true,
+          "rejectedTaskId": "1a3bed0c-64bb-4468-9ccd-422b7c885b09",
+          "reason": "\u4e3b\u5c4b\u9762\u5927\u9762\u79ef\u7eb9\u7406\u88ab\u62c9\u6210\u626d\u66f2\u7684\u957f\u6761\uff0c\u53f3\u4e0a\u90e8\u8fd8\u51fa\u73b0\u7a81\u5140\u7684\u6a2a\u5411\u6ce2\u7eb9\uff0c\u74e6\u7247\u7eb9\u7406\u5df2\u96be\u4ee5\u8fa8\u8ba4\u3002"
+        },
+        "faces": {
+          "quota": 28200,
+          "actual": 22712,
+          "instances": 2,
+          "boundBy": "proposal"
+        },
+        "localAabb": {
+          "min": [
+            -0.4005376398563385,
+            -0.2847018539905548,
+            -0.5
+          ],
+          "max": [
+            0.4005376398563385,
+            0.2847018539905548,
+            0.5
+          ]
+        },
+        "shownSize": [
+          2.921073785773656,
+          1.6632702449059373,
+          2.34
+        ],
+        "lodTiers": [
+          {
+            "level": 0,
+            "triangles": 11356,
+            "mode": "original"
+          },
+          {
+            "level": 1,
+            "triangles": 3500,
+            "mode": "uv-safe"
+          }
+        ],
+        "axisFit": {
+          "name": null,
+          "gain": 1,
+          "before": 1.7134918445926843,
+          "after": 1.7134918445926843,
+          "rejected": {
+            "name": "x-90",
+            "gain": 1.3546935338768678
+          }
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box",
+        "color": "#34384d"
+      },
+      "bounds": {
+        "width": 4.5,
+        "height": 2.85,
+        "depth": 2.34
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          4.5,
+          2.85,
+          2.34
+        ]
+      },
+      "polyBudget": 14142,
+      "detail": "mid",
+      "instanceCount": 2,
+      "route": {
+        "line": "model",
+        "why": "\u644a\u5230 14100 \u9762 \u2192 \u56fe\u751f 3D\u3002\u54ac\u4f4f\u5b83\u7684\u662f\u6a21\u578b\u63d0\u8bae\u672c\u8eab\uff08\u5b83\u62a5\u7684\u6570\u6bd4\u4e24\u9053\u914d\u989d\u90fd\u5c0f\uff09\u3002 Production suitability (keep): The low roofline, upturned eaves, and solid timber walls define the silhouette at its recessed viewing distance.",
+        "faces": 14100,
+        "boundBy": "proposal",
+        "reasonCode": "model_face_budget",
+        "faceAllocation": {
+          "proposal": 14142,
+          "declaration": 14142,
+          "cap": 14142,
+          "policy": 200000,
+          "tail": 842425,
+          "constrained": 14142,
+          "granted": 14100
+        }
+      }
+    },
+    "shrub": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/shrub.js"
+      },
+      "generated": {
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        "status": "skipped",
+        "failReason": null,
+        "resource": null,
+        "sha256": null
+      },
+      "variantCount": 1,
+      "foliage": true,
+      "foliageAsset": {
+        "spec": null,
+        "texture": null,
+        "bark": null,
+        "triangles": null,
+        "sha256": null,
+        "status": "failed",
+        "faces": {
+          "quota": 10500,
+          "actual": null
+        },
+        "attempts": 1,
+        "failReason": "\u690d\u88ab JS \u751f\u6210\u5931\u8d25\uff1a\u8bbe\u8ba1\u56fe\u672a\u5b8c\u6210\uff1a\u83b7\u53d6\u6570\u636e\u5e93\u8fde\u63a5\u8d85\u65f6\uff08\u7b49\u5f85 5410 ms\uff09"
+      },
+      "emergency": {
+        "primitive": "box"
+      },
+      "bounds": {
+        "width": 1.3,
+        "height": 0.73,
+        "depth": 1.1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.3,
+          0.73,
+          1.1
+        ]
+      },
+      "polyBudget": 8000,
+      "detail": "mid",
+      "instanceCount": 7,
+      "route": {
+        "line": "foliage",
+        "why": "\u58f0\u660e\u6807\u4e86\u53f6\u72b6\u8f6e\u5ed3 \u2192 \u690d\u88ab\u7ebf\uff08alpha \u526a\u5f71\u5361\u7247 + \u7a0b\u5e8f\u5316\u6811\u5e72\uff09\uff0c\u76ee\u6807 1500 \u9762/\u4efd\u3002\u4e0d\u770b Tripo \u644a\u5230\u591a\u5c11\u9762\uff1a\u5b83\u4ea4\u7684\u662f\u5b9e\u5fc3\u7f51\u683c\u3001\u6ca1\u6709\u53f6\u9699\uff0c\u7ed9\u4e24\u4e07\u9762\u4e5f\u8fd8\u662f\u4e00\u56e2\u7cca\u3002 Production suitability (keep): Leaf clusters preserve the pointed tips, small gaps, and irregular edges of the shrub's rounded lobes.",
+        "faces": 1500,
+        "reasonCode": "foliage_shape"
+      }
+    },
+    "bamboo": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/bamboo.js"
+      },
+      "generated": {
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        "status": "skipped",
+        "failReason": null,
+        "resource": null,
+        "sha256": null
+      },
+      "variantCount": 1,
+      "foliage": true,
+      "foliageAsset": {
+        "spec": null,
+        "texture": null,
+        "bark": null,
+        "triangles": null,
+        "sha256": null,
+        "status": "failed",
+        "faces": {
+          "quota": 4500,
+          "actual": null
+        },
+        "attempts": 1,
+        "failReason": "\u690d\u88ab JS \u751f\u6210\u5931\u8d25\uff1a\u8bbe\u8ba1\u56fe\u672a\u5b8c\u6210\uff1a\u83b7\u53d6\u6570\u636e\u5e93\u8fde\u63a5\u8d85\u65f6\uff08\u7b49\u5f85 5410 ms\uff09"
+      },
+      "emergency": {
+        "primitive": "box"
+      },
+      "bounds": {
+        "width": 1.1,
+        "height": 2.03,
+        "depth": 0.84
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1.1,
+          2.03,
+          0.84
+        ]
+      },
+      "polyBudget": 11547,
+      "detail": "mid",
+      "instanceCount": 3,
+      "route": {
+        "line": "foliage",
+        "why": "\u58f0\u660e\u6807\u4e86\u53f6\u72b6\u8f6e\u5ed3 \u2192 \u690d\u88ab\u7ebf\uff08alpha \u526a\u5f71\u5361\u7247 + \u7a0b\u5e8f\u5316\u6811\u5e72\uff09\uff0c\u76ee\u6807 1500 \u9762/\u4efd\u3002\u4e0d\u770b Tripo \u644a\u5230\u591a\u5c11\u9762\uff1a\u5b83\u4ea4\u7684\u662f\u5b9e\u5fc3\u7f51\u683c\u3001\u6ca1\u6709\u53f6\u9699\uff0c\u7ed9\u4e24\u4e07\u9762\u4e5f\u8fd8\u662f\u4e00\u56e2\u7cca\u3002 Production suitability (keep): Solid slender reeds and fine leaf geometry can retain the open gaps between the sparse, layered sprays.",
+        "faces": 1500,
+        "reasonCode": "foliage_shape"
+      }
+    },
+    "workroom": {
+      "kind": "mesh",
+      "procedural": {
+        "module": "src/assets/workroom.js",
+        "spec": {
+          "animated": false,
+          "tier": "hero",
+          "dimensions": {
+            "width": {
+              "min": 8.8,
+              "max": 8.8,
+              "default": 8.8
+            },
+            "height": {
+              "min": 4,
+              "max": 4,
+              "default": 4
+            },
+            "depth": {
+              "min": 5.4,
+              "max": 5.4,
+              "default": 5.4
+            }
+          }
+        },
+        "delivery": {
+          "status": "ready",
+          "module": "assets/procedural/workroom/88d982fe55669fb325277d308f4d87c888358b92ffe270d146187ae50434fb72.js",
+          "triangles": 48600,
+          "albedo": [
+            {
+              "name": "walnut",
+              "path": "assets/procedural/workroom/albedo-2ffcdd2a3f20eae9aee6ea5c3ba5f36cd6f16ba8878d99d990eb64b2c2d8db94.webp"
+            }
+          ]
+        },
+        "faces": {
+          "quota": null,
+          "actual": 48600
+        }
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "variantCount": 1,
+      "emergency": {
+        "primitive": "box"
+      },
+      "bounds": {
+        "width": 8.8,
+        "height": 4,
+        "depth": 5.4
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          8.8,
+          4,
+          5.4
+        ]
+      },
+      "polyBudget": 20000,
+      "detail": "mid",
+      "instanceCount": 1
+    },
+    "grain": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/grain.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Seamless extremely fine natural pebbled veg-tanned leather, matte golden nut tan, soft tiny clustered pores, neutral even light, no cuts or designs.",
+        "resolution": "high",
+        "base": "assets/textures/grain-base.webp",
+        "blend": null,
+        "tilingMeters": 0.48,
+        "uvScale": 2.08,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "high",
+          "assigned": "high"
+        },
+        "textureDimensions": {
+          "base": [
+            1024,
+            1024
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "flesh": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/flesh.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Soft fibrous rough underside of vegetable tanned leather, horizontal muted tan fibers and minute soft flecks; no stitching.",
+        "base": "assets/textures/flesh-base.webp",
+        "blend": null,
+        "tilingMeters": 1,
+        "uvScale": 1,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "planks": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/planks.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Seamless worn dark warm walnut workbench grain running left right, oiled satin, tool scratches and rubbed patina, no cast shadows.",
+        "base": "assets/textures/planks-base.webp",
+        "blend": null,
+        "tilingMeters": 2.2,
+        "uvScale": 0.45,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "timber": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/timber.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Vertical old Chinese workshop walnut wall boards, dark burnt umber with narrow joints, visible vertical worn grain.",
+        "base": "assets/textures/timber-base.webp",
+        "blend": null,
+        "tilingMeters": 2,
+        "uvScale": 0.5,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "weave_red": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/weave_red.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Fine oxblood burgundy work-mat cloth, uneven mature worn wool close weave, no borders or seam.",
+        "base": "assets/textures/weave_red-base.webp",
+        "blend": null,
+        "tilingMeters": 0.48,
+        "uvScale": 2.08,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "weave_gray": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/weave_gray.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Fine loose weave of gray brown coarse flax rags, a few thread variations, seamless, no folds or lighting.",
+        "base": "assets/textures/weave_gray-base.webp",
+        "blend": null,
+        "tilingMeters": 0.35,
+        "uvScale": 2.86,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "sponge_cells": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/sponge_cells.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Seamless irregular tiny pores on natural ochre hand sponge, deep brown small pore cores and earthy golden sponge foam.",
+        "base": "assets/textures/sponge_cells-base.webp",
+        "blend": null,
+        "tilingMeters": 0.32,
+        "uvScale": 3.13,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "roof_tiles": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/roof_tiles.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Dark blue gray carved old Chinese roof tiles ridge pattern, gentle rain-darkened texture, low-poly art material.",
+        "base": "assets/textures/roof_tiles-base.webp",
+        "blend": null,
+        "tilingMeters": 1.55,
+        "uvScale": 0.65,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "paper": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/paper.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Fibrous translucent antique Xuan paper texture, warm taupe parchment with faint gray thread bundles, no artwork.",
+        "base": "assets/textures/paper-base.webp",
+        "blend": null,
+        "tilingMeters": 1,
+        "uvScale": 1,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "hide_macro": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/hide_macro.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Broad softly mottled chestnut and russet natural leather tone variation over a complete hide, organic gradual reddish darkening, no seams or pores.",
+        "base": "assets/textures/hide_macro-base.webp",
+        "blend": null,
+        "tilingMeters": 2.4,
+        "uvScale": 0.42,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "mat_macro": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/mat_macro.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Broad irregular rubbed burgundy and oxblood color patches like across an entire worn workshop craft mat, no bands or projected shadows.",
+        "base": "assets/textures/mat_macro-base.webp",
+        "blend": null,
+        "tilingMeters": 5,
+        "uvScale": 0.2,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "hill_macro": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/hill_macro.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Cool distant hillside and tree canopy tonal masses horizontally pooled, violet navy and dark teal layers, soft rainy dusk, seamless macro-scale for distant world geometry.",
+        "base": "assets/textures/hill_macro-base.webp",
+        "blend": null,
+        "tilingMeters": 38,
+        "uvScale": 0.03,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            512,
+            512
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 0.05,
+        "depth": 1
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          0.05,
+          1
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "dusk": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/dusk.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Rainy dusk indigo-blue overcast sky looking through Chinese courtyard window, slight lighter cool band near horizon, no foreground or structures.",
+        "mode": "sky",
+        "declaredAspect": [
+          2,
+          1
+        ],
+        "aspect": [
+          720,
+          364
+        ],
+        "base": "assets/textures/dusk-base.webp",
+        "blend": null,
+        "uvScale": 1,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            720,
+            364
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 2,
+        "height": 1,
+        "depth": 0.05
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          2,
+          1,
+          0.05
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "bamboo_ink": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/bamboo_ink.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "One diagonal delicate black ink bamboo branch and pointed leaves, translucent cutout only, for screen-printing over warm Xuan paper.",
+        "mode": "graphic",
+        "alpha": true,
+        "declaredAspect": [
+          2,
+          3
+        ],
+        "aspect": [
+          414,
+          630
+        ],
+        "base": "assets/textures/bamboo_ink-base.webp",
+        "blend": null,
+        "uvScale": 1,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            414,
+            630
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 2,
+        "height": 3,
+        "depth": 0.05
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          2,
+          3,
+          0.05
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "landscape_ink": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/landscape_ink.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Single classical warm parchment Chinese monochrome ink scroll landscape, misty mountaintops and pine branches rendered in traditional washes, no text or rods.",
+        "mode": "graphic",
+        "declaredAspect": [
+          2,
+          3
+        ],
+        "aspect": [
+          418,
+          628
+        ],
+        "base": "assets/textures/landscape_ink-base.webp",
+        "blend": null,
+        "uvScale": 1,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            418,
+            628
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 2,
+        "height": 3,
+        "depth": 0.05
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          2,
+          3,
+          0.05
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "blue_botanical": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/blue_botanical.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Traditional Ming indigo cobalt blue botanical sprig with flowers as a ceramic motif decal, transparent isolated brushwork.",
+        "mode": "graphic",
+        "alpha": true,
+        "declaredAspect": [
+          1,
+          1
+        ],
+        "aspect": [
+          420,
+          624
+        ],
+        "base": "assets/textures/blue_botanical-base.webp",
+        "blend": null,
+        "uvScale": 1,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            420,
+            624
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 1,
+        "depth": 0.05
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          1,
+          0.05
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    },
+    "pot_floral": {
+      "kind": "surface",
+      "procedural": {
+        "module": "src/assets/pot_floral.js"
+      },
+      "generated": {
+        "status": "placeholder",
+        "resource": null,
+        "sha256": null,
+        "transform": {
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotationY": 0,
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "material": {
+        "baseDescription": "Dark ink floral peony decorative stamp silhouette for worn brown Chinese brush-pot, isolated cutout, no border.",
+        "mode": "graphic",
+        "alpha": true,
+        "declaredAspect": [
+          1,
+          1
+        ],
+        "aspect": [
+          536,
+          488
+        ],
+        "base": "assets/textures/pot_floral-base.webp",
+        "blend": null,
+        "uvScale": 1,
+        "brightness": 1,
+        "triplanar": false,
+        "resolutionAllocation": {
+          "requested": "low",
+          "assigned": "low"
+        },
+        "textureDimensions": {
+          "base": [
+            536,
+            488
+          ]
+        },
+        "failReason": null,
+        "attempts": 0
+      },
+      "emergency": {
+        "primitive": "plane"
+      },
+      "bounds": {
+        "width": 1,
+        "height": 1,
+        "depth": 0.05
+      },
+      "origin": "bottom-center",
+      "forward": "+z",
+      "collider": {
+        "type": "box",
+        "size": [
+          1,
+          1,
+          0.05
+        ]
+      },
+      "polyBudget": 0,
+      "instanceCount": 1
+    }
+  },
+  "surfacePbr": {
+    "normalAtlas": "assets/textures/surface-pbr-normal-atlas.webp",
+    "ormAtlas": "assets/textures/surface-pbr-orm-atlas.webp",
+    "width": 1024,
+    "height": 1024,
+    "slots": {
+      "flesh": {
+        "uvOffset": [
+          0,
+          0.5
+        ],
+        "uvCore": [
+          0.46875,
+          0.46875
+        ],
+        "uvGutter": [
+          0.015625,
+          0.015625
+        ],
+        "maxGrad": 0.005859375,
+        "resolution": 512
+      },
+      "grain": {
+        "uvOffset": [
+          0.5,
+          0.5
+        ],
+        "uvCore": [
+          0.46875,
+          0.46875
+        ],
+        "uvGutter": [
+          0.015625,
+          0.015625
+        ],
+        "maxGrad": 0.005859375,
+        "resolution": 512
+      },
+      "hide_macro": {
+        "uvOffset": [
+          0,
+          0
+        ],
+        "uvCore": [
+          0.46875,
+          0.46875
+        ],
+        "uvGutter": [
+          0.015625,
+          0.015625
+        ],
+        "maxGrad": 0.005859375,
+        "resolution": 512
+      }
+    }
+  }
+}
